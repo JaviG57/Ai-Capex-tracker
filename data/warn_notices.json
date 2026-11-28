@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T19:47:52.942089Z",
+  "generated_at": "2026-11-28T18:37:40.901470Z",
   "lookback_days": 365,
-  "states_ok": 28,
+  "states_ok": 27,
   "states_total": 41,
   "state_status": {
     "ak": "ok",
@@ -39,7 +39,7 @@
     "sc": "ok",
     "sd": "ok",
     "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 309, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
-    "tx": "ok",
+    "tx": "no output (exit 1): b/python3.11/site-packages/warn/scrapers/tx.py\", line 77, in scrape\n    raise Exception(\"Scraper isn't scraping.\")\nException: Scraper isn't scraping.\n",
     "ut": "ok",
     "va": "ok",
     "vt": "ok",
@@ -508,6 +508,22 @@
         "layoff_or_closure": "Layoff Permanent",
         "county": "Santa Clara County",
         "source_file": "warn-report-for-7-1-25-to-6-30-26.pdf"
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "state": "MO",
+      "date": "2026-03-31",
+      "employees_affected": 539,
+      "raw": {
+        "Received Sort descending": "03/31/2026",
+        "Title": "Oracle",
+        "Industry": "Software Publisher",
+        "Location(s)": "Kansas City",
+        "County": "Jackson",
+        "Region": "Kansas City",
+        "Type": "Layoff",
+        "Layoff date(s)": "05/26/2026 06/01/2026"
       }
     },
     {
