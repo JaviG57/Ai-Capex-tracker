@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T18:37:40.901470Z",
+  "generated_at": "2026-11-29T19:01:05.769580Z",
   "lookback_days": 365,
-  "states_ok": 27,
+  "states_ok": 26,
   "states_total": 41,
   "state_status": {
     "ak": "ok",
@@ -19,7 +19,7 @@
     "id": "no output (exit 1): /pdf.py\", line 52, in __init__\n    raise PdfminerException(e)\npdfplumber.utils.exceptions.PdfminerException: No /Root object! - Is this really a PDF?\n",
     "il": "ok",
     "in": "ok",
-    "ks": "ok",
+    "ks": "timeout",
     "ky": "no output (exit 1): thon3.11/site-packages/warn/scrapers/ky.py\", line 8, in <module>\n    from pyquery import PyQuery as pq\nModuleNotFoundError: No module named 'pyquery'\n",
     "la": "no output (exit 1): n/3.11.18/x64/lib/python3.11/site-packages/warn/cache.py\", line 138, in write\n    fh.write(content)\nTypeError: write() argument must be str, not None\n",
     "md": "ok",
