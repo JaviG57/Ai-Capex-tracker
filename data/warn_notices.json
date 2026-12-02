@@ -1,45 +1,48 @@
 {
-  "generated_at": "2026-11-30T23:53:26.817582Z",
+  "generated_at": "2026-12-02T08:26:00.800489Z",
   "lookback_days": 365,
-  "states_ok": 27,
-  "states_total": 41,
+  "states_ok": 32,
+  "states_total": 44,
   "state_status": {
-    "ak": "ok",
-    "al": "ok",
+    "ak": "timeout",
+    "al": "no output (exit 1): ib/python3.11/site-packages/warn/scrapers/al.py\", line 8, in <module>\n    import niquests as requests\nModuleNotFoundError: No module named 'niquests'\n",
     "az": "ok",
     "ca": "ok",
-    "co": "no output (exit 1): rs/co.py\", line 292, in scrape\n    standardized_key = header_crosswalk[key]\n                       ~~~~~~~~~~~~~~~~^^^^^\nKeyError: 'CO Notifications'\n",
-    "ct": "no output (exit 1): ='dolpublicdocumentlibrary.ct.gov', port=443) at 0x71d53845e710>, 'Connection to dolpublicdocumentlibrary.ct.gov timed out. (connect timeout=None)'))\n",
-    "dc": "no output (exit 1): ingSchema(\nrequests.exceptions.MissingSchema: Invalid URL '/page/rapid-response': No scheme supplied. Perhaps you meant https:///page/rapid-response?\n",
+    "co": "ok",
+    "ct": "ok",
+    "dc": "ok",
     "de": "ok",
-    "fl": "no output (exit 1): ape\n    pageholder = soup.select(\"div.mainContentArea\")[0]\n                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
+    "fl": "no output (exit 1): .11.18/x64/lib/python3.11/site-packages/warn/scrapers/fl.py\", line 7, in <module>\n    import niquests\nModuleNotFoundError: No module named 'niquests'\n",
     "ga": "ok",
-    "hi": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 309, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
+    "hi": "no output (exit 1): thon3.11/site-packages/warn/scrapers/hi.py\", line 5, in <module>\n    from pyquery import PyQuery as pq\nModuleNotFoundError: No module named 'pyquery'\n",
     "ia": "ok",
-    "id": "no output (exit 1): /pdf.py\", line 52, in __init__\n    raise PdfminerException(e)\npdfplumber.utils.exceptions.PdfminerException: No /Root object! - Is this really a PDF?\n",
+    "id": "ok",
     "il": "ok",
     "in": "ok",
-    "ks": "timeout",
+    "ks": "ok",
     "ky": "no output (exit 1): thon3.11/site-packages/warn/scrapers/ky.py\", line 8, in <module>\n    from pyquery import PyQuery as pq\nModuleNotFoundError: No module named 'pyquery'\n",
-    "la": "no output (exit 1): n/3.11.18/x64/lib/python3.11/site-packages/warn/cache.py\", line 138, in write\n    fh.write(content)\nTypeError: write() argument must be str, not None\n",
+    "la": "no output (exit 1): y\", line 5, in <module>\n    import camelot  # pip install camelot-py==1.0.9 for now\n    ^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'camelot'\n",
+    "ma": "no output (exit 1): n/3.11.18/x64/lib/python3.11/site-packages/warn/cache.py\", line 138, in write\n    fh.write(content)\nTypeError: write() argument must be str, not None\n",
     "md": "ok",
     "me": "ok",
     "mi": "no output (exit 1): thon3.11/site-packages/warn/scrapers/mi.py\", line 6, in <module>\n    from pyquery import PyQuery as pq\nModuleNotFoundError: No module named 'pyquery'\n",
     "mo": "ok",
+    "ms": "no output (exit 1): thon3.11/site-packages/warn/scrapers/ms.py\", line 5, in <module>\n    from pyquery import PyQuery as pq\nModuleNotFoundError: No module named 'pyquery'\n",
     "mt": "ok",
+    "nd": "ok",
     "ne": "ok",
     "nj": "ok",
     "nm": "ok",
-    "ny": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 309, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
-    "oh": "no output (exit 1): otFound(\nbs4.exceptions.FeatureNotFound: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?\n",
+    "ny": "ok",
+    "oh": "no output (exit 1): dule>\n    import niquests as requests  # Avoid some detection schemes\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'niquests'\n",
     "ok": "ok",
     "or": "ok",
     "pa": "ok",
-    "ri": "no output (exit 1): ignore\")\n                                 ^^^^^^^^^\nUnboundLocalError: cannot access local variable 'headers' where it is not associated with a value\n",
+    "ri": "ok",
     "sc": "ok",
     "sd": "ok",
-    "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 309, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
-    "tx": "ok",
+    "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
+    "tx": "no output (exit 1): ib/python3.11/site-packages/warn/scrapers/tx.py\", line 8, in <module>\n    import niquests as requests\nModuleNotFoundError: No module named 'niquests'\n",
     "ut": "ok",
     "va": "ok",
     "vt": "ok",
@@ -265,6 +268,22 @@
     },
     {
       "ticker": "ORCL",
+      "state": "NY",
+      "date": "2026-07-01",
+      "employees_affected": 62,
+      "raw": {
+        "Business Legal Name": "Oracle America, Inc.",
+        "Date Layoff/Closure Starts": "2026-07-01",
+        "Date of WARN Notice ": "2026-04-02",
+        "Date Posted  ": "2026-07-10",
+        "Impacted Site Address": "100 Woods Road  Valhalla, NY, 10595",
+        "Impacted Site County": "Westchester",
+        "Layoff or Closure?": "Layoff",
+        "Permanent or Temporary Layoff?": "Permanent"
+      }
+    },
+    {
+      "ticker": "ORCL",
       "state": "WA",
       "date": "2026-06-01",
       "employees_affected": 475,
@@ -276,6 +295,22 @@
         "Closure Layoff": "Layoff",
         "Type of Layoff": "Permanent",
         "Received Date": "3/31/2026"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "NY",
+      "date": "2026-05-30",
+      "employees_affected": 542,
+      "raw": {
+        "Business Legal Name": "Amazon (Western)",
+        "Date Layoff/Closure Starts": "2026-05-30",
+        "Date of WARN Notice ": "2026-02-27",
+        "Date Posted  ": "2026-03-17",
+        "Impacted Site Address": "4201 Walden Ave  Lancaster, NY, 14086",
+        "Impacted Site County": "Erie",
+        "Layoff or Closure?": "Closure",
+        "Permanent or Temporary Layoff?": "Permanent"
       }
     },
     {
@@ -404,16 +439,64 @@
     },
     {
       "ticker": "AMZN",
+      "state": "NY",
+      "date": "2026-04-28",
+      "employees_affected": 135,
+      "raw": {
+        "Business Legal Name": "Amazon",
+        "Date Layoff/Closure Starts": "2026-04-28",
+        "Date of WARN Notice ": "2026-01-28",
+        "Date Posted  ": "2026-02-17",
+        "Impacted Site Address": "1440 Broadway  New York City, NY, 10018",
+        "Impacted Site County": "New York",
+        "Layoff or Closure?": "Layoff",
+        "Permanent or Temporary Layoff?": "Permanent"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "NY",
+      "date": "2026-04-28",
+      "employees_affected": 71,
+      "raw": {
+        "Business Legal Name": "Amazon (Long Island)",
+        "Date Layoff/Closure Starts": "2026-04-28",
+        "Date of WARN Notice ": "2026-01-27",
+        "Date Posted  ": "2026-02-24",
+        "Impacted Site Address": "3620 Long Beach Rd  Oceanside, NY, 11572",
+        "Impacted Site County": "Nassau",
+        "Layoff or Closure?": "Closure",
+        "Permanent or Temporary Layoff?": "Permanent"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "NY",
+      "date": "2026-04-28",
+      "employees_affected": 44,
+      "raw": {
+        "Business Legal Name": "Amazon (Long Island)",
+        "Date Layoff/Closure Starts": "2026-04-28",
+        "Date of WARN Notice ": "2026-01-27",
+        "Date Posted  ": "2026-02-24",
+        "Impacted Site Address": "4054 Nesconset Highway  East Setauket, NY, 11733",
+        "Impacted Site County": "Suffolk",
+        "Layoff or Closure?": "Closure",
+        "Permanent or Temporary Layoff?": "Permanent"
+      }
+    },
+    {
+      "ticker": "AMZN",
       "state": "PA",
       "date": "2026-04-28",
       "employees_affected": 983,
       "raw": {
-        "addressfull": "555 Spring Garden St Philadelphia, PA 19123 (approx. 205 employees affected)\r, 1837 Street Rd Bensalem, PA 19020 (approx. 161 employees affected)\r, 389 Easton Road Warrington, PA 18976 (approx. 144 employees affected)\r, 102 Park Ave Willow Grove, PA 19090 (approx. 127 employees affected)\r, 2924 Springfield Rd Broomall, PA 19008 (approx. 189 employees affected)\r, 2424 E. Lincoln Hwy Langhorne, PA 19047 (approx. 157 employees affected)",
-        "closure_or_layoff": "Layoff",
         "company": "Amazon Fresh",
+        "addressfull": "555 Spring Garden St Philadelphia, PA 19123 (approx. 205 employees affected)\r, 1837 Street Rd Bensalem, PA 19020 (approx. 161 employees affected)\r, 389 Easton Road Warrington, PA 18976 (approx. 144 employees affected)\r, 102 Park Ave Willow Grove, PA 19090 (approx. 127 employees affected)\r, 2924 Springfield Rd Broomall, PA 19008 (approx. 189 employees affected)\r, 2424 E. Lincoln Hwy Langhorne, PA 19047 (approx. 157 employees affected)",
         "county": "Bucks, Delaware, Montgomery and Philadelphia",
+        "jobs": "983",
         "date_effective": "4/28/26",
-        "jobs": "983"
+        "closure_or_layoff": "Layoff"
       }
     },
     {
@@ -508,6 +591,22 @@
         "layoff_or_closure": "Layoff Permanent",
         "county": "Santa Clara County",
         "source_file": "warn-report-for-7-1-25-to-6-30-26.pdf"
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "state": "MO",
+      "date": "2026-03-31",
+      "employees_affected": 539,
+      "raw": {
+        "Received Sort descending": "03/31/2026",
+        "Title": "Oracle",
+        "Industry": "Software Publisher",
+        "Location(s)": "Kansas City",
+        "County": "Jackson",
+        "Region": "Kansas City",
+        "Type": "Layoff",
+        "Layoff date(s)": "05/26/2026 06/01/2026"
       }
     },
     {
@@ -1486,6 +1585,86 @@
     },
     {
       "ticker": "AMZN",
+      "state": "MD",
+      "date": "2026-01-28",
+      "employees_affected": 129,
+      "raw": {
+        "Notice Date": "01/28/2026",
+        "NAICS Code": "454110",
+        "Company": "Amazon - MAF1 facility",
+        "Location": "5463 Wisconsin Ave. Chevy Chase, MD 20815",
+        "Local Area": "Montgomery County",
+        "Total Employees": "129",
+        "Effective Date": "04/28/2026",
+        "Type": "Plant Closure"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "MD",
+      "date": "2026-01-28",
+      "employees_affected": 118,
+      "raw": {
+        "Notice Date": "01/28/2026",
+        "NAICS Code": "454110",
+        "Company": "Amazon - MAG5 facility",
+        "Location": "8525 Chevy Chase Lake Terrace Chevy Chase, MD 20815",
+        "Local Area": "Montgomery County",
+        "Total Employees": "118",
+        "Effective Date": "04/28/2026",
+        "Type": "Plant Closure"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "MD",
+      "date": "2026-01-28",
+      "employees_affected": 155,
+      "raw": {
+        "Notice Date": "01/28/2026",
+        "NAICS Code": "454110",
+        "Company": "Amazon - MAH5 facility",
+        "Location": "15790 Shady Grove Road Gaithersburg, MD 20877",
+        "Local Area": "Montgomery County",
+        "Total Employees": "155",
+        "Effective Date": "04/28/2026",
+        "Type": "Plant Closure"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "MD",
+      "date": "2026-01-28",
+      "employees_affected": 156,
+      "raw": {
+        "Notice Date": "01/28/2026",
+        "NAICS Code": "454110",
+        "Company": "Amazon - MAT8 facility",
+        "Location": "6711 Ritchie Highway Glen Burnie, MD 21061",
+        "Local Area": "Anne Arundel County",
+        "Total Employees": "156",
+        "Effective Date": "04/28/2026",
+        "Type": "Plant Closure"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "state": "MD",
+      "date": "2026-01-28",
+      "employees_affected": 184,
+      "raw": {
+        "Notice Date": "01/28/2026",
+        "NAICS Code": "454110",
+        "Company": "Amazon - MAV2 facility",
+        "Location": "12263 Prosperity Drive Silver Spring, MD 20904",
+        "Local Area": "Montgomery County",
+        "Total Employees": "184",
+        "Effective Date": "04/28/2026",
+        "Type": "Plant Closure"
+      }
+    },
+    {
+      "ticker": "AMZN",
       "state": "VA",
       "date": "2026-01-28",
       "employees_affected": 691,
@@ -1668,42 +1847,6 @@
         "Closure Layoff": "Layoff",
         "Type of Layoff": "Permanent",
         "Received Date": "10/23/2025"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": null,
-      "employees_affected": null,
-      "raw": {
-        "null": [
-          "01/28/2026",
-          "454110",
-          "Amazon - MAF1 facility",
-          "5463 Wisconsin Ave. Chevy Chase, MD 20815",
-          "Montgomery County",
-          "129",
-          "04/28/2026",
-          "Plant Closure"
-        ]
-      }
-    },
-    {
-      "ticker": "ORCL",
-      "state": "MD",
-      "date": null,
-      "employees_affected": null,
-      "raw": {
-        "null": [
-          "9/29/2023",
-          "513210",
-          "Oracle America, Inc.",
-          "12200-12211 Plum Orchard Dr. Silver Spring, MD 20904",
-          "Montgomery",
-          "102",
-          "11/30/2023",
-          "Mass Layoff - No Recall"
-        ]
       }
     }
   ]
