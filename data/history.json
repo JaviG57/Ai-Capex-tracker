@@ -17633,5 +17633,242 @@
       }
     },
     "summary": "The fundamentals still show no deceleration: the big four hyperscalers' latest quarters (all through September 30) put capex growth at Amazon +120.1% YoY ($77.26bn, +42.5% QoQ), Google +114.4% YoY ($51.35bn), Microsoft +103% YoY ($39.37bn) and Meta +80.3% YoY ($33.94bn) \u2014 all still accelerating or holding near triple-digit growth, with Oracle the standout at +235.2% YoY ($28.5bn) off its August quarter. Nothing here moved today; it's quarterly data, and it's the real signal underneath the daily noise.\n\nToday is a weekend with markets closed, so stock prices are Thursday's closes and 8-K counts are a mechanical zero across every name \u2014 not a quiet news day. Job posting churn (jobs_new/jobs_closed) is similarly depressed everywhere (Oracle, Dell, Vertiv, CoreWeave all showing 1d drops of 50-93%) purely because postings and closures don't happen on weekends; ignore it. The same applies to the GitHub commit counts (PyTorch, vLLM, TensorRT-LLM, DeepSpeed all down double digits d1) \u2014 a weekly cycle, not slowing development.\n\nLooking at the like-for-like 7d/30d figures instead: AMD's hiring is genuinely hot, with jobs_overall up 15.1% w/w and 19.5% m/m and jobs_ai up 27.9% w/w \u2014 a real acceleration, not noise. Eaton shows a similar pattern (jobs_ai +50% w/w, jobs_last_30d +115.6% m/m) alongside steady capex growth (+54.5% YoY), a rare case where hiring and spending signals point the same direction. ASML's job"
+  },
+  {
+    "date": "2026-12-06",
+    "companies": {
+      "MSFT": {
+        "jobs_overall": 2079,
+        "jobs_ai": null,
+        "jobs_source": "ms_careers_browser",
+        "jobs_approx": true,
+        "stock_price": 450.0,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 223000,
+        "headcount_as_of": "2026-06-30",
+        "warn_notices_90d": 1,
+        "warn_employees_90d": 277
+      },
+      "GOOGL": {
+        "jobs_overall": 0,
+        "jobs_ai": 0,
+        "jobs_last_30d": 0,
+        "stock_price": 285.39,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 190820,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AMZN": {
+        "jobs_overall": 10000,
+        "jobs_ai": 409,
+        "jobs_source": "amazon_jobs",
+        "jobs_capped": true,
+        "jobs_new": null,
+        "jobs_closed": null,
+        "stock_price": 254.52,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 1576000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 3,
+        "warn_employees_90d": 310
+      },
+      "META": {
+        "jobs_overall": 2860,
+        "jobs_ai": 460,
+        "jobs_source": "metacareers_browser",
+        "jobs_approx": true,
+        "stock_price": 625.7,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 78865,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "NVDA": {
+        "stock_price": 138.81,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 42000,
+        "headcount_as_of": "2026-01-25",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AVGO": {
+        "stock_price": 317.18,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 33000,
+        "headcount_as_of": "2025-11-02",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AMD": {
+        "stock_price": 451.14,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 31000,
+        "headcount_as_of": "2025-12-27",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "TSM": {
+        "stock_price": 358.41,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 103073,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ASML": {
+        "stock_price": 1323.35,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 42416,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ARM": {
+        "jobs_overall": 11468,
+        "jobs_ai": 98,
+        "jobs_last_30d": 419,
+        "stock_price": 161.39,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 9584,
+        "headcount_as_of": "2026-03-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ORCL": {
+        "jobs_overall": 3084,
+        "jobs_ai": 60,
+        "jobs_source": "oracle",
+        "jobs_new": 25,
+        "jobs_closed": 37,
+        "stock_price": 97.52,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 141000,
+        "headcount_as_of": "2026-05-31",
+        "warn_notices_90d": 4,
+        "warn_employees_90d": 800
+      },
+      "DELL": {
+        "jobs_overall": 598,
+        "jobs_ai": 34,
+        "jobs_source": "oracle",
+        "jobs_new": 4,
+        "jobs_closed": 5,
+        "stock_price": 355.17,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 97000,
+        "headcount_as_of": "2026-01-30",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "SMCI": {
+        "jobs_overall": 5983,
+        "jobs_ai": 4,
+        "jobs_last_30d": 240,
+        "stock_price": 24.53,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 7000,
+        "headcount_as_of": "2026-06-30",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "CRWV": {
+        "jobs_overall": 331,
+        "jobs_ai": 14,
+        "jobs_source": "greenhouse",
+        "jobs_new": 0,
+        "jobs_closed": 0,
+        "stock_price": 47.94,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 2189,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "DLR": {
+        "jobs_overall": 4462,
+        "jobs_ai": 7,
+        "jobs_last_30d": 240,
+        "stock_price": 169.42,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 4282,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "EQIX": {
+        "stock_price": 1014.52,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 13716,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "VRT": {
+        "jobs_overall": 2380,
+        "jobs_ai": 35,
+        "jobs_source": "oracle",
+        "jobs_new": 5,
+        "jobs_closed": 5,
+        "stock_price": 191.54,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 34000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ETN": {
+        "jobs_overall": 57812,
+        "jobs_ai": 20,
+        "jobs_last_30d": 4832,
+        "stock_price": 342.78,
+        "price_date": "2026-12-04",
+        "sec_8k_filings_today": 0,
+        "headcount": 97000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      }
+    },
+    "macro": {
+      "pytorch/pytorch": {
+        "commits_last_24h": 17
+      },
+      "huggingface/transformers": {
+        "commits_last_24h": 0
+      },
+      "vllm-project/vllm": {
+        "commits_last_24h": 39
+      },
+      "ggerganov/llama.cpp": {
+        "commits_last_24h": 19
+      },
+      "NVIDIA/TensorRT-LLM": {
+        "commits_last_24h": 2
+      },
+      "microsoft/DeepSpeed": {
+        "commits_last_24h": 0
+      }
+    },
+    "summary": ""
   }
 ]
