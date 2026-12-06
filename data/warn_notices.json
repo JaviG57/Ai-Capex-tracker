@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:03:14.825743Z",
+  "generated_at": "2026-12-06T18:59:10.571986Z",
   "lookback_days": 365,
   "states_ok": 33,
   "states_total": 44,
@@ -41,7 +41,7 @@
     "ri": "ok",
     "sc": "ok",
     "sd": "ok",
-    "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
+    "tn": "no output (exit 1): ectionError(err, request=request)\nrequests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))\n",
     "tx": "no output (exit 1): ib/python3.11/site-packages/warn/scrapers/tx.py\", line 8, in <module>\n    import niquests as requests\nModuleNotFoundError: No module named 'niquests'\n",
     "ut": "ok",
     "va": "ok",
