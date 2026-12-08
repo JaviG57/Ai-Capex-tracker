@@ -17875,12 +17875,12 @@
     "date": "2026-12-08",
     "companies": {
       "MSFT": {
-        "jobs_overall": 2107,
+        "jobs_overall": 2123,
         "jobs_ai": null,
         "jobs_source": "ms_careers_browser",
         "jobs_approx": true,
-        "stock_price": 458.57,
-        "price_date": "2026-12-07",
+        "stock_price": 476.88,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 223000,
         "headcount_as_of": "2026-06-30",
@@ -17891,8 +17891,8 @@
         "jobs_overall": 0,
         "jobs_ai": 0,
         "jobs_last_30d": 0,
-        "stock_price": 287.75,
-        "price_date": "2026-12-07",
+        "stock_price": 284.55,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 190820,
         "headcount_as_of": "2025-12-31",
@@ -17901,13 +17901,13 @@
       },
       "AMZN": {
         "jobs_overall": 10000,
-        "jobs_ai": 409,
+        "jobs_ai": 401,
         "jobs_source": "amazon_jobs",
         "jobs_capped": true,
         "jobs_new": null,
         "jobs_closed": null,
-        "stock_price": 255.26,
-        "price_date": "2026-12-07",
+        "stock_price": 259.43,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 1576000,
         "headcount_as_of": "2025-12-31",
@@ -17916,20 +17916,20 @@
       },
       "META": {
         "jobs_overall": 2860,
-        "jobs_ai": 460,
+        "jobs_ai": 480,
         "jobs_source": "metacareers_browser",
         "jobs_approx": true,
-        "stock_price": 650.6,
-        "price_date": "2026-12-07",
-        "sec_8k_filings_today": 0,
+        "stock_price": 660.62,
+        "price_date": "2026-12-08",
+        "sec_8k_filings_today": 1,
         "headcount": 78865,
         "headcount_as_of": "2025-12-31",
         "warn_notices_90d": 0,
         "warn_employees_90d": 0
       },
       "NVDA": {
-        "stock_price": 130.87,
-        "price_date": "2026-12-07",
+        "stock_price": 129.86,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 42000,
         "headcount_as_of": "2026-01-25",
@@ -17937,8 +17937,8 @@
         "warn_employees_90d": 0
       },
       "AVGO": {
-        "stock_price": 310.22,
-        "price_date": "2026-12-07",
+        "stock_price": 312.04,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 33000,
         "headcount_as_of": "2025-11-02",
@@ -17949,9 +17949,9 @@
         "jobs_overall": 33147,
         "jobs_ai": 206,
         "jobs_last_30d": 1338,
-        "stock_price": 428.69,
-        "price_date": "2026-12-07",
-        "sec_8k_filings_today": 0,
+        "stock_price": 418.96,
+        "price_date": "2026-12-08",
+        "sec_8k_filings_today": 1,
         "headcount": 31000,
         "headcount_as_of": "2025-12-27",
         "warn_notices_90d": 0,
@@ -17961,8 +17961,8 @@
         "jobs_overall": 5009,
         "jobs_ai": 12,
         "jobs_last_30d": 81,
-        "stock_price": 340.8,
-        "price_date": "2026-12-07",
+        "stock_price": 337.64,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 103073,
         "headcount_as_of": "2025-12-31",
@@ -17970,8 +17970,8 @@
         "warn_employees_90d": 0
       },
       "ASML": {
-        "stock_price": 1333.57,
-        "price_date": "2026-12-07",
+        "stock_price": 1329.57,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 42416,
         "headcount_as_of": "2025-12-31",
@@ -17979,8 +17979,8 @@
         "warn_employees_90d": 0
       },
       "ARM": {
-        "stock_price": 153.85,
-        "price_date": "2026-12-07",
+        "stock_price": 153.43,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 9584,
         "headcount_as_of": "2026-03-31",
@@ -17988,13 +17988,13 @@
         "warn_employees_90d": 0
       },
       "ORCL": {
-        "jobs_overall": 3071,
+        "jobs_overall": 3031,
         "jobs_ai": 60,
         "jobs_source": "oracle",
-        "jobs_new": 67,
-        "jobs_closed": 80,
-        "stock_price": 94.8,
-        "price_date": "2026-12-07",
+        "jobs_new": 149,
+        "jobs_closed": 202,
+        "stock_price": 97.18,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 141000,
         "headcount_as_of": "2026-05-31",
@@ -18002,13 +18002,13 @@
         "warn_employees_90d": 359
       },
       "DELL": {
-        "jobs_overall": 614,
-        "jobs_ai": 38,
+        "jobs_overall": 630,
+        "jobs_ai": 44,
         "jobs_source": "oracle",
-        "jobs_new": 36,
-        "jobs_closed": 20,
-        "stock_price": 334.14,
-        "price_date": "2026-12-07",
+        "jobs_new": 66,
+        "jobs_closed": 34,
+        "stock_price": 341.99,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 97000,
         "headcount_as_of": "2026-01-30",
@@ -18016,8 +18016,8 @@
         "warn_employees_90d": 0
       },
       "SMCI": {
-        "stock_price": 23.08,
-        "price_date": "2026-12-07",
+        "stock_price": 22.34,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 7000,
         "headcount_as_of": "2026-06-30",
@@ -18025,13 +18025,13 @@
         "warn_employees_90d": 0
       },
       "CRWV": {
-        "jobs_overall": 328,
+        "jobs_overall": 323,
         "jobs_ai": 14,
         "jobs_source": "greenhouse",
         "jobs_new": 5,
-        "jobs_closed": 8,
-        "stock_price": 45.23,
-        "price_date": "2026-12-07",
+        "jobs_closed": 13,
+        "stock_price": 44.87,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 2189,
         "headcount_as_of": "2025-12-31",
@@ -18042,8 +18042,8 @@
         "jobs_overall": 4471,
         "jobs_ai": 7,
         "jobs_last_30d": 221,
-        "stock_price": 166.4,
-        "price_date": "2026-12-07",
+        "stock_price": 166.61,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 4282,
         "headcount_as_of": "2025-12-31",
@@ -18051,8 +18051,8 @@
         "warn_employees_90d": 0
       },
       "EQIX": {
-        "stock_price": 1007.85,
-        "price_date": "2026-12-07",
+        "stock_price": 993.56,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 13716,
         "headcount_as_of": "2025-12-31",
@@ -18060,13 +18060,13 @@
         "warn_employees_90d": 0
       },
       "VRT": {
-        "jobs_overall": 2391,
+        "jobs_overall": 2385,
         "jobs_ai": 33,
         "jobs_source": "oracle",
-        "jobs_new": 58,
-        "jobs_closed": 47,
-        "stock_price": 174.77,
-        "price_date": "2026-12-07",
+        "jobs_new": 90,
+        "jobs_closed": 85,
+        "stock_price": 178.85,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 34000,
         "headcount_as_of": "2025-12-31",
@@ -18077,8 +18077,8 @@
         "jobs_overall": 58073,
         "jobs_ai": 16,
         "jobs_last_30d": 4578,
-        "stock_price": 328.21,
-        "price_date": "2026-12-07",
+        "stock_price": 329.02,
+        "price_date": "2026-12-08",
         "sec_8k_filings_today": 0,
         "headcount": 97000,
         "headcount_as_of": "2025-12-31",
@@ -18088,24 +18088,24 @@
     },
     "macro": {
       "pytorch/pytorch": {
-        "commits_last_24h": 94
+        "commits_last_24h": 82
       },
       "huggingface/transformers": {
-        "commits_last_24h": 32
+        "commits_last_24h": 16
       },
       "vllm-project/vllm": {
         "commits_last_24h": 100
       },
       "ggerganov/llama.cpp": {
-        "commits_last_24h": 43
+        "commits_last_24h": 30
       },
       "NVIDIA/TensorRT-LLM": {
-        "commits_last_24h": 42
+        "commits_last_24h": 54
       },
       "microsoft/DeepSpeed": {
-        "commits_last_24h": 1
+        "commits_last_24h": 15
       }
     },
-    "summary": ""
+    "summary": "The capex numbers still tell an unambiguous story: every hyperscaler grew spend both sequentially and year-over-year in the quarter ending September 30, 2026, with Amazon's $77.26bn up 42.5% QoQ and 120.1% YoY, Oracle's $28.5bn (fiscal quarter ending August 31) up 72.8% QoQ and 235.2% YoY, and CoreWeave's $9.44bn up 295.2% YoY \u2014 none of this is decelerating. Broadcom's capex, off a small base, jumped 130.3% QoQ and 274.6% YoY. The one deceleration signal sits with AMD and Dell, whose capex actually fell QoQ (-19.8% and -20.5% respectively) even as YoY growth stays strongly positive, consistent with lumpy quarter-to-quarter buildout rather than a pullback.\n\nOn the daily/weekly layer, the standout divergence is equities versus postings: Nvidia's stock is down 28.9% over 30 days and AMD's fell 7.1% today alone, yet AMD's AI job postings are up 15.1% over 30 days and overall postings up 19.9% \u2014 hiring demand hasn't followed the selloff. Oracle and Vertiv both show enormous jobs_new/jobs_closed swings (Oracle +645% d7 new postings against +573% closures, Vertiv +8900% d7 new against roughly matched closures), but these are low-base ATS metrics where a handful of postings produce triple-digit percentages \u2014 noise, not a hiring-freeze signal, despite the eye-catching figures.\n\nThe clearest cross-company synchrony is semiconductor-equipment and AI-infra stocks selling off together: Nvidia -13.7% (7d), TSM -4.4%, ARM -10.6%,"
   }
 ]
