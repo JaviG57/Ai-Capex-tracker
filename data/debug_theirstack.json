@@ -1,40 +1,112 @@
 {
   "error": null,
   "companies_queried": [
+    "SMCI",
+    "DLR",
+    "ETN",
     "GOOGL",
-    "AMD",
-    "TSM",
-    "ASML",
-    "ARM"
+    "AMD"
   ],
   "jobs_returned": {
+    "SMCI": {
+      "jobs_overall": 5998,
+      "jobs_ai": 4,
+      "jobs_last_30d": 182
+    },
+    "DLR": {
+      "jobs_overall": 4500,
+      "jobs_ai": 7,
+      "jobs_last_30d": 228
+    },
+    "ETN": {
+      "jobs_overall": 58578,
+      "jobs_ai": 16,
+      "jobs_last_30d": 4608
+    },
     "GOOGL": {
       "jobs_overall": 0,
       "jobs_ai": 0,
       "jobs_last_30d": 0
     },
     "AMD": {
-      "jobs_overall": 33241,
-      "jobs_ai": 203,
-      "jobs_last_30d": 1385
-    },
-    "TSM": {
-      "jobs_overall": 5012,
-      "jobs_ai": 11,
-      "jobs_last_30d": 76
-    },
-    "ASML": {
-      "jobs_overall": 18294,
-      "jobs_ai": 56,
-      "jobs_last_30d": 1162
-    },
-    "ARM": {
-      "jobs_overall": 11505,
-      "jobs_ai": 95,
-      "jobs_last_30d": 382
+      "jobs_overall": 33325,
+      "jobs_ai": 208,
+      "jobs_last_30d": 1440
     }
   },
   "request_log": [
+    {
+      "payload": {
+        "company_domain_or": [
+          "supermicro.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":4,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":922646641,\"job_title\":\"Sr. Product Engineer- AI Infrastructure\",\"url\":\"https://www.linkedin.com/jobs/view/4470628516/\",\"date_posted\":\"2026-11-05\",\"has_blurred_data\":false,\"company\":\"Supermicro\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4470628516/\",\"location\":\"San Jose, CA\",\"short_location\":\"San Jose, CA\",\"long_location\":\"San Jose, CA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-11-05T10:58:38.035000Z\",\"closed_at\":\"2026-11-19T10:57:23Z\",\"company_domain\":\"supermicro.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":null,\"technology_slugs\":[],\"keyword_slugs\":[\"artificial-intelligence\",\"ai-infrastructure\",\"instructional-design-id\",\"command-center\",\"non-disclosure-agreement-nda\",\"certificate-authority-ca\",\"graphics-processing-unit-gpu\",\"systems-integration\",\"new-product-introduction\",\"debugging\",\"customer-facing\",\"networking-telecommunications\",\"power-and-cooling\",\"cyber-essentials-ce\",\"troubleshooting\",\"scripting\",\"time-and-attendance\",\"hours-of-work\",\"training-certification\",\"education-training\",\"training-and-development\",\"commuting\",\"salary-range\",\"equal-employment-opportunity-eeo\"],\"description\":\"****Job Req ID: 30307****\\n**About Supermicro**\\nSupermicro\u00ae is a Top Tier provider of advanced server, storage, and networking solutions for Data Center, Cloud Computing, Enterprise IT, Hadoop/ Big Data, Hyperscale, HPC and IoT/Embedded customers worldwide. We are the #5 fastest growing company among the Silicon Valley Top 50 technology firms. Our unprecedented global expansion has provided us with the opportunity to offer a large number of new positions to the technology community. We seek talented, passionate, and committed engineers, technologists, and business leaders to join us.\\n  \\n  \\n**Job Summary**\\nThe OEM server group is seeking a talented Sr. Product Engineer to be part of a growing team that manages some of the highest visibility accounts at Supermicro. The ideal PE candidate should have either relevant industry experience or are familiar with the server hardware industry, can hit the ground running from day 1, and most importantly be a team player. This individual should also be able to perform their day-to-day duties with minimal supervision and help support internal teams with product or process issues.\\n  \\n  \\nThis position will be based in our headqu"
+    },
+    {
+      "payload": {
+        "company_domain_or": [
+          "digitalrealty.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":7,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":955252651,\"job_title\":\"Senior AI Engineer\",\"url\":\"https://www.linkedin.com/jobs/view/4491810116/\",\"date_posted\":\"2026-11-18\",\"has_blurred_data\":false,\"company\":\"Digital Realty\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4491810116/\",\"location\":\"Denver, CO\",\"short_location\":\"Denver, CO\",\"long_location\":\"Denver, CO\",\"state_code\":\"CO\",\"latitude\":39.73915100097656,\"longitude\":-104.98470306396484,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-11-18T18:27:50.699000Z\",\"closed_at\":\"2026-11-20T18:34:51Z\",\"company_domain\":\"digitalrealty.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"python\",\"fastapi\",\"microsoft-fabric\",\"postgresql\",\"graphql\",\"opentelemetry\",\"microsoft-azure\",\"azure-monitor\",\"azure-application-insights\",\"azure-search\",\"openai\",\"power-virtual-agents\"],\"keyword_slugs\":[\"artificial-intelligence\",\"job-descriptions\",\"moving-average\",\"non-disclosure-agreement-nda\",\"certificate-authority-ca\",\"federated-learning-fl\",\"availability-zones\",\"search-and-retrieval\",\"retrieval-augmented-generation-rag\",\"sql\",\"ai-platform\",\"python\",\"fastapi\",\"authentication\",\"testing-and-analysis\",\"automation-testing\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"routing-and-switching\",\"microsoft-fabric\",\"data-lakehouse\",\"postgresql\",\"postgres\",\"graphql\",\"master-data\",\"data-platform\",\"enterprise-ai\",\"large-language-model-llm\",\"customer-intelligence-ci\",\"continuous-integration\",\"ci-cd\",\"planning-and-forecasting\",\"electrical-engineering-and-planning\",\"compliance\",\"use-case\",\"data-access\",\"enterprise-application-security\",\"application-security\",\"web-application-security\",\"secrets-management\",\"least-privilege\",\"web-application-firewall-waf\",\"cloud-security\",\"cloud-infrastructure-security\",\"observability\",\"opentelemetry\",\"microsoft-azure\",\"azure-monitor\",\"azure-application-insights\",\"application-insights\",\"network-latency\",\"mentoring\",\"generative-artificial-intelligence-generative-ai\",\"application-programming-interface-api\",\"training-and-development\",\"networking-telecommunications\",\"api-management\",\"data-engineering\",\"coaching-mentoring\",\"computer-science\",\"azure-search\",\"openai\",\"power-virtual-agents\",\"ai-governance\",\"data-center\",\"server-farms\",\"insurance-consulting-and-technology\",\"environment-health-and-safety-hsse\",\"health-and-safety\",\"workplace-safety\",\"salary-range\",\"time-and-attendance\",\"education-training\",\"t"
+    },
+    {
+      "payload": {
+        "company_domain_or": [
+          "eaton.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":16,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":996203533,\"job_title\":\"AI Engineer - MDM\",\"url\":\"https://career41.sapsf.com/career?career_job_req_id=74532&career_ns=job_listing&company=eatoncorpo&jobPipeline=Indeed&lang=en_US\",\"date_posted\":\"2026-12-02\",\"has_blurred_data\":false,\"company\":\"Eaton\",\"final_url\":\"https://career41.sapsf.com/career?career_job_req_id=74532&career_ns=job_listing&company=eatoncorpo&jobPipeline=Indeed&lang=en_US\",\"source_url\":\"https://indeed.com/viewjob?jk=3e78e375e8fd8340\",\"location\":\"Pune, Maharashtra\",\"short_location\":\"Pune, Maharashtra\",\"long_location\":\"Pune, Maharashtra\",\"state_code\":\"MH\",\"latitude\":18.51874351501465,\"longitude\":73.86022186279297,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"India\",\"country_codes\":[\"IN\"],\"country_code\":\"IN\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-02T08:34:51.816000Z\",\"closed_at\":null,\"company_domain\":\"eaton.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[],\"easy_apply\":true,\"technology_slugs\":[\"python\",\"snowflake\",\"power-bi\",\"sap\",\"successfactors\"],\"keyword_slugs\":[\"artificial-intelligence\",\"master-data-management-mdm\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"master-data\",\"data-management\",\"data-quality\",\"information-technology\",\"continuous-improvement-process-cip\",\"reporting-and-disclosure\",\"adaptive-project-management-and-reporting\",\"workflow\",\"testing-and-analysis\",\"responsible-ai\",\"data-privacy-and-protection\",\"cyber-security\",\"access-control\",\"human-in-the-loop-hitl\",\"insurance-consulting-and-technology\",\"computer-science\",\"data-science\",\"machine-learning\",\"analytics\",\"data-analytics\",\"data-governance\",\"product-data-management\",\"generative-artificial-intelligence-generative-ai\",\"prompt-engineering\",\"product-information-management-pim\",\"product-information-management\",\"privileged-identity-management-pim\",\"database-migration-and-conversion\",\"data-migration\",\"python\",\"sql\",\"snowflake\",\"power-and-cooling\",\"power-bi\",\"business-intelligence\",\"sap\",\"automated-workflow\",\"workflow-automation\",\"training-and-development\",\"personal-development\",\"successfactors\"],\"description\":\"## **What you\u2019ll do:**\\n\\nThis position will be responsible for developing and maintaining AI-enablement capabilities to support Master Data Management processes, with a focus on improving data quality, consistency, completeness, automation, and stewardship effectiveness for data used across Eaton\u2019s enterprise systems, digital platforms, analytics, and business initiatives.\\n\\n\\\"\u2022 Design, develop, and maintain AI-enabled solutions to support master data management,"
+    },
     {
       "payload": {
         "company_domain_or": [
@@ -93,79 +165,7 @@
         "page": 0
       },
       "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":203,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1026454838,\"job_title\":\"Software Development Engineer in Test - AI Platform\",\"url\":\"https://www.linkedin.com/jobs/view/4482276426/\",\"date_posted\":\"2026-12-09\",\"has_blurred_data\":false,\"company\":\"AMD\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4482276426/\",\"location\":\"Santa Clara, CA\",\"short_location\":\"Santa Clara, CA\",\"long_location\":\"Santa Clara, CA\",\"state_code\":\"CA\",\"latitude\":37.35411071777344,\"longitude\":-121.95523834228516,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":\"$172k - $258k per year\",\"salary_string_raw\":null,\"min_annual_salary\":172000,\"min_annual_salary_usd\":172000.0,\"max_annual_salary\":258000,\"max_annual_salary_usd\":258000.0,\"avg_annual_salary_usd\":215000.0,\"salary_currency\":\"USD\",\"salary_period\":\"year\",\"min_salary\":172000.0,\"max_salary\":258000.0,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-09T10:01:04.223000Z\",\"closed_at\":null,\"company_domain\":\"amd.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"python\",\"github\"],\"keyword_slugs\":[\"software-development\",\"training-and-development\",\"sensors-test-measurement\",\"artificial-intelligence\",\"ai-platform\",\"insurance-consulting-and-technology\",\"application-specific-integrated-circuits-asics\",\"asic-design\",\"debugging\",\"python\",\"fashion-designers-collections\",\"credit-and-collections\",\"linux\",\"testing-and-analysis\",\"automation-testing\",\"source-code-control\",\"software-version-management\",\"revision-management\",\"version-control\",\"embedded-control-automation\",\"github\",\"effective-communication\",\"graphics-processing-unit-gpu\",\"accelerators\",\"networking-telecommunications\",\"computer-science\",\"electrical-engineering-and-planning\"],\"description\":\"**ADVANCE YOUR CAREER. ADVANCE THE WORLD.**\\nAt AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future.\\n  \\n  \\nWhether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Join us and, together, we\u2019ll advance your career.\\n  \\n  \\n**The Role**\\nAMD is looking for a specialized software engineer who is passionate about improving the performance of key applications and benchmarks\\n**.**\\nYou will be a member of a core team of incredibly talented industry specialists and will work with the very latest hardware and software technology.\\n  \\n  \\n**The Person**\\nThe ideal candidate should be passionate about software engineering and possess leadership skills to drive sophisticated "
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "tsmc.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":11,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":942157663,\"job_title\":\"[2027 Summer] AI Research and Engineering Intern for Business Intelligence (8023)\",\"url\":\"https://ro.careers.tsmc.com/job/San-Jose-2027-Summer-AI-Research-and-Engineering-Intern-for-Business-Intelligence-(8023)-CA-95101/1370315466/\",\"date_posted\":\"2026-11-12\",\"has_blurred_data\":false,\"company\":\"TSMC\",\"final_url\":\"https://ro.careers.tsmc.com/job/San-Jose-2027-Summer-AI-Research-and-Engineering-Intern-for-Business-Intelligence-(8023)-CA-95101/1370315466/\",\"source_url\":\"https://indeed.com/viewjob?jk=7364121e98d720db\",\"location\":\"San Jose, CA\",\"short_location\":\"San Jose, CA\",\"long_location\":\"San Jose, CA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":\"$85.3k - $108.2k per year\",\"salary_string_raw\":\"$41 - $52 an hour\",\"min_annual_salary\":85280,\"min_annual_salary_usd\":85280.0,\"max_annual_salary\":108160,\"max_annual_salary_usd\":108160.0,\"avg_annual_salary_usd\":96720.0,\"salary_currency\":\"USD\",\"salary_period\":\"hour\",\"min_salary\":41.0,\"max_salary\":52.0,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"junior\",\"discovered_at\":\"2026-11-13T11:37:45.009000Z\",\"closed_at\":\"2026-11-14T03:12:16Z\",\"company_domain\":\"tsmc.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"internship\",\"seasonal\"],\"easy_apply\":false,\"technology_slugs\":[\"guardrails\",\"python\",\"aws-sdks\",\"vllm\",\"sglang\",\"docker\",\"kubernetes\",\"power-bi\",\"streamlit\",\"javascript\",\"react\",\"wellspring\"],\"keyword_slugs\":[\"artificial-intelligence\",\"business-intelligence\",\"cyber-intelligence\",\"training-certification\",\"education-training\",\"training-and-development\",\"internships\",\"mentoring\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"sandboxing\",\"i-o-memory-peripheral-connectors\",\"errors-omissions-e-o\",\"repair-and-recovery\",\"hours-of-work\",\"multi-agent-systems-mas\",\"model-context-protocol-mcp\",\"microsoft-certification\",\"service-management-and-orchestration-smo\",\"time-and-attendance\",\"foundation-models\",\"planning-and-forecasting\",\"financial-forecasting\",\"demand-forecasting\",\"supply-chain\",\"large-language-model-llm\",\"ai-infrastructure\",\"routing-and-switching\",\"network-latency\",\"observability\",\"guardrails\",\"racking-protection\",\"safety-barriers\",\"assessment-assessment-tools\",\"synthetic-data\",\"fine-tuning\",\"vehicle-modification-tuning\",\"distillation\",\"reinforcement-learning\",\"sql\",\"ablation\",\"machine-learning\",\"deep-learning\",\"model-monitoring\",\"actionable-insights\",\"presentations\",\"computer-science\",\"electrical-engineering-and-planning\",\"analytics\",\"data-analytics\",\"python\",\"data-management\",\"aws-sdks\",\"vllm\",\"sglang\",\"machine-learning-ops-mlops\",\"docker\",\"kubernetes\",\"customer-intelligence-ci\",\"continuous-integration\",\"ci-cd\",\"graphics-processing-unit"
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "asml.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":56,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1027972770,\"job_title\":\"Internship-Algorithm/Deep Learning\",\"url\":\"https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297\",\"date_posted\":\"2026-12-09\",\"has_blurred_data\":false,\"company\":\"ASML\",\"final_url\":\"https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297\",\"source_url\":\"https://asml.wd3.myworkdayjobs.com/asmlext1/job/Internship-Algorithm-Deep-Learning_J-00359297\",\"location\":\"San Jose, CA, USA\",\"short_location\":\"San Jose, CA, USA\",\"long_location\":\"San Jose, CA, USA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"junior\",\"discovered_at\":\"2026-12-09T18:53:47.023000Z\",\"closed_at\":null,\"company_domain\":\"asml.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"benchmark\",\"python\",\"pytorch\",\"workday\"],\"keyword_slugs\":[\"internships\",\"deep-learning\",\"offshore-software-r-d\",\"research-and-development-test\",\"sensors-test-measurement\",\"computer-vision\",\"image-recognition\",\"strategic-energy-management-sem\",\"search-engine-marketing-sem\",\"training-and-development\",\"artificial-intelligence\",\"testing-and-analysis\",\"image-analysis\",\"few-shot-learning-fsl\",\"foundation-models\",\"benchmarking\",\"benchmark\",\"machine-learning\",\"synthetic-data\",\"object-detection\",\"model-performance\",\"youth-organizations-resources\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"scalability\",\"presentations\",\"education-training\",\"computer-science\",\"electrical-engineering-and-planning\",\"data-science\",\"cyber-intelligence\",\"python\",\"pytorch\",\"monitor-and-analyze-performance\",\"neural-networks\",\"transfer-learning\",\"network-latency\",\"diversity\",\"workday\"],\"description\":\"**Introduction**\\n\\nAs an intern, you will work with R&D engineers and test prototyping computer vision and deep learning algorithms help SEM defect inspection tasks for various patterns/layers, improve system throughput and computation efficiency.\\n\\n  \\n\\n## **Role and Responsibilities**\\n\\nAs a Algorithm/Deep Learning Intern, you will support research and development activities focused on AI-driven defect inspection and image analysis.\\n\\n- Develop and evaluate few-shot learning approaches for semiconductor defect classification using foundation model features such as DINOv2.\\n- Benchmark machine learning solutions against existing auto"
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "arm.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":95,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1027420074,\"job_title\":\"Staff AI Engineer\",\"url\":\"https://www.linkedin.com/jobs/view/4483639734/\",\"date_posted\":\"2026-12-09\",\"has_blurred_data\":false,\"company\":\"Arm\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4483639734/\",\"location\":\"Seattle, WA\",\"short_location\":\"Seattle, WA\",\"long_location\":\"Seattle, WA\",\"state_code\":\"WA\",\"latitude\":47.60620880126953,\"longitude\":-122.33206939697266,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"staff\",\"discovered_at\":\"2026-12-09T15:37:28.789000Z\",\"closed_at\":null,\"company_domain\":\"arm.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"aws-sdks\",\"pytorch\",\"python\",\"cplusplus\",\"rust\",\"golang\",\"aws-iot\",\"vllm\"],\"keyword_slugs\":[\"artificial-intelligence\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"aws-sdks\",\"assessment-assessment-tools\",\"pytorch\",\"network-latency\",\"training-and-development\",\"single-board-computer-sbc\",\"sensors-test-measurement\",\"sensors-feedback-devices\",\"testing-and-analysis\",\"observability\",\"open-source\",\"application-programming-interface-api\",\"api-design\",\"distributed-computing\",\"python\",\"cplusplus\",\"rust\",\"golang\",\"large-language-model-llm\",\"machine-learning\",\"remote-procedure-call-rpc\",\"linux\",\"customer-intelligence-ci\",\"continuous-integration\",\"ci-cd\",\"computer-science\",\"electrical-engineering-and-planning\",\"publish-subscribe-pub-sub\",\"internet-of-things-iot\",\"aws-iot\",\"at-t-internet-of-things\",\"model-context-protocol-mcp\",\"neural-processing-unit-npu\",\"vllm\",\"payouts\",\"salary-range\",\"recruiting-career-management\",\"hotels-accommodations\"],\"description\":\"Arm is building the foundational platform software for the next generation of Physical AI systems on Arm: software that lets AI applications and agents perceive, reason and act through real devices, reliably and on-device, across robotics, industrial automation and the smart home. The work sits at the intersection of distributed systems, edge computing and AI infrastructure.\\n  \\n  \\nThis is a rare opportunity to join a new team in Seattle and build new products and reference implementations that enable developers to put the latest Arm technology to work in their solutions.\\n  \\n  \\n**Job Overview**\\nBuilding intelligent systems that interact with the physical world requires bringing together AI models, diverse hardware, and software frameworks across the cloud and edge. Developers need simpler ways to connect thes"
+      "body_snippet": "{\"metadata\":{\"total_results\":208,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1032789567,\"job_title\":\"AI Framework & Diffusion Engineer\",\"url\":\"https://www.linkedin.com/jobs/view/4498799032/\",\"date_posted\":\"2026-12-10\",\"has_blurred_data\":false,\"company\":\"AMD\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4498799032/\",\"location\":\"Stockholm, Stockholm County\",\"short_location\":\"Stockholm, Stockholm County\",\"long_location\":\"Stockholm, Stockholm County\",\"state_code\":\"AB\",\"latitude\":59.32938003540039,\"longitude\":18.068710327148438,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"Sweden\",\"country_codes\":[\"SE\"],\"country_code\":\"SE\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-10T23:31:42.358000Z\",\"closed_at\":null,\"company_domain\":\"amd.com\",\"hiring_team\":[{\"first_name\":\"Murray\",\"full_name\":\"Murray Hennessy\",\"linkedin_url\":\"https://www.linkedin.com/in/martin-hennessy/\",\"role\":\"\",\"image_url\":\"\",\"thumbnail_url\":\"https://media.licdn.com/dms/image/v2/D4E03AQEZ2XTShuBPBw/profile-displayphoto-scale_400_400/B4EaDtpFeTIoAg-/0/1790693369162?e=2147483647&v=beta&t=q_XU4W_GBGid1eWCQayoYYYEzkiKHxKelNaPj_AoXjA\"}],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"cuda\",\"benchmark\",\"pytorch\",\"vllm\",\"sglang\",\"hugging-face\",\"qwen\",\"docker\",\"cplusplus\",\"triton\"],\"keyword_slugs\":[\"artificial-intelligence\",\"cuda\",\"i-o-memory-peripheral-connectors\",\"interactive-video\",\"video-interaction\",\"time-and-attendance\",\"network-latency\",\"benchmarking\",\"benchmark\",\"machine-learning\",\"credentialing-profiling\",\"graphics-processing-unit-gpu\",\"pytorch\",\"open-source\",\"vllm\",\"sglang\",\"hugging-face\",\"qwen\",\"docker\",\"customer-intelligence-ci\",\"continuous-integration\",\"freight-rate-analysis-benchmarking\",\"cplusplus\",\"triton\",\"computer-science\",\"electrical-engineering-and-planning\"],\"description\":\"**ADVANCE YOUR CAREER. ADVANCE THE WORLD.**\\nAt AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future.\\n  \\n  \\nWhether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Join us and, together, we\u2019ll advance your career.\\n  \\n  \\nTHE ROLE\\n  \\n  \\nWe are looking for a software engineer to make frontier generative models run fast on AMD GPUs, in the open-source frameworks people use to serve them. Today that means image and video diffusion t"
     }
   ]
 }
