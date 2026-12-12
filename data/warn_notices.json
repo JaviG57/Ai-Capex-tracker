@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:03:47.226220Z",
+  "generated_at": "2026-12-12T03:55:43.381683Z",
   "lookback_days": 365,
   "states_ok": 32,
   "states_total": 44,
@@ -23,7 +23,7 @@
     "ky": "ok",
     "la": "no output (exit 1): y\", line 5, in <module>\n    import camelot  # pip install camelot-py==1.0.9 for now\n    ^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'camelot'\n",
     "ma": "no output (exit 1): n/3.11.18/x64/lib/python3.11/site-packages/warn/cache.py\", line 138, in write\n    fh.write(content)\nTypeError: write() argument must be str, not None\n",
-    "md": "no output (exit 1): le:\n         ^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2020.shtml.html'\n",
+    "md": "no output (exit 1): le:\n         ^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2022.shtml.html'\n",
     "me": "ok",
     "mi": "no output (exit 1): packages/warn/scrapers/mi.py\", line 120, in scrape\n    line[translations[title]] = content\n         ~~~~~~~~~~~~^^^^^^^\nKeyError: 'First layoff date'\n",
     "mo": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
