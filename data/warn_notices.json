@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T04:58:10.405299Z",
+  "generated_at": "2026-12-16T20:10:38.557862Z",
   "lookback_days": 365,
-  "states_ok": 32,
+  "states_ok": 35,
   "states_total": 44,
   "state_status": {
     "ak": "ok",
-    "al": "no output (exit 1): /python3.11/site-packages/warn/scrapers/al.py\", line 61, in scrape\n    assert \"scraper\" == \"working\"\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "al": "ok",
     "az": "timeout",
     "ca": "ok",
     "co": "ok",
-    "ct": "no output (exit 1): or(<urllib3.connection.HTTPSConnection object at 0x7e84bf8e84d0>, 'Connection to dolpublicdocumentlibrary.ct.gov timed out. (connect timeout=None)'))\n",
+    "ct": "ok",
     "dc": "ok",
     "de": "ok",
     "fl": "no output (exit 1): pe\n    most_recent_year = int(list(href_lookup.keys())[0])\n                           ~~~~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
-    "ga": "timeout",
+    "ga": "ok",
     "hi": "ok",
     "ia": "ok",
     "id": "ok",
@@ -23,7 +23,7 @@
     "ky": "ok",
     "la": "no output (exit 1): y\", line 5, in <module>\n    import camelot  # pip install camelot-py==1.0.9 for now\n    ^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'camelot'\n",
     "ma": "no output (exit 1): n/3.11.18/x64/lib/python3.11/site-packages/warn/cache.py\", line 138, in write\n    fh.write(content)\nTypeError: write() argument must be str, not None\n",
-    "md": "ok",
+    "md": "no output (exit 1): le:\n         ^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.warn-scraper/cache/md/warn2014.shtml.html'\n",
     "me": "ok",
     "mi": "no output (exit 1): packages/warn/scrapers/mi.py\", line 120, in scrape\n    line[translations[title]] = content\n         ~~~~~~~~~~~~^^^^^^^\nKeyError: 'First layoff date'\n",
     "mo": "ok",
@@ -32,7 +32,7 @@
     "nd": "ok",
     "ne": "ok",
     "nj": "ok",
-    "nm": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
+    "nm": "ok",
     "ny": "ok",
     "oh": "ok",
     "ok": "ok",
@@ -1581,86 +1581,6 @@
         "Location Zipcode": "60477-1611",
         "County": "Cook County",
         "LWIA #": "7"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": "2026-01-28",
-      "employees_affected": 129,
-      "raw": {
-        "Notice Date": "01/28/2026",
-        "NAICS Code": "454110",
-        "Company": "Amazon - MAF1 facility",
-        "Location": "5463 Wisconsin Ave. Chevy Chase, MD 20815",
-        "Local Area": "Montgomery County",
-        "Total Employees": "129",
-        "Effective Date": "04/28/2026",
-        "Type": "Plant Closure"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": "2026-01-28",
-      "employees_affected": 118,
-      "raw": {
-        "Notice Date": "01/28/2026",
-        "NAICS Code": "454110",
-        "Company": "Amazon - MAG5 facility",
-        "Location": "8525 Chevy Chase Lake Terrace Chevy Chase, MD 20815",
-        "Local Area": "Montgomery County",
-        "Total Employees": "118",
-        "Effective Date": "04/28/2026",
-        "Type": "Plant Closure"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": "2026-01-28",
-      "employees_affected": 155,
-      "raw": {
-        "Notice Date": "01/28/2026",
-        "NAICS Code": "454110",
-        "Company": "Amazon - MAH5 facility",
-        "Location": "15790 Shady Grove Road Gaithersburg, MD 20877",
-        "Local Area": "Montgomery County",
-        "Total Employees": "155",
-        "Effective Date": "04/28/2026",
-        "Type": "Plant Closure"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": "2026-01-28",
-      "employees_affected": 156,
-      "raw": {
-        "Notice Date": "01/28/2026",
-        "NAICS Code": "454110",
-        "Company": "Amazon - MAT8 facility",
-        "Location": "6711 Ritchie Highway Glen Burnie, MD 21061",
-        "Local Area": "Anne Arundel County",
-        "Total Employees": "156",
-        "Effective Date": "04/28/2026",
-        "Type": "Plant Closure"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "state": "MD",
-      "date": "2026-01-28",
-      "employees_affected": 184,
-      "raw": {
-        "Notice Date": "01/28/2026",
-        "NAICS Code": "454110",
-        "Company": "Amazon - MAV2 facility",
-        "Location": "12263 Prosperity Drive Silver Spring, MD 20904",
-        "Local Area": "Montgomery County",
-        "Total Employees": "184",
-        "Effective Date": "04/28/2026",
-        "Type": "Plant Closure"
       }
     },
     {
