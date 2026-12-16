@@ -9,14 +9,14 @@
   ],
   "jobs_returned": {
     "DLR": {
-      "jobs_overall": 4521,
+      "jobs_overall": 4522,
       "jobs_ai": 7,
-      "jobs_last_30d": 208
+      "jobs_last_30d": 207
     },
     "ETN": {
-      "jobs_overall": 59529,
+      "jobs_overall": 59647,
       "jobs_ai": 10,
-      "jobs_last_30d": 4480
+      "jobs_last_30d": 4516
     },
     "GOOGL": {
       "jobs_overall": 0,
@@ -24,14 +24,14 @@
       "jobs_last_30d": 0
     },
     "AMD": {
-      "jobs_overall": 33510,
-      "jobs_ai": 193,
-      "jobs_last_30d": 1256
+      "jobs_overall": 33528,
+      "jobs_ai": 199,
+      "jobs_last_30d": 1265
     },
     "TSM": {
-      "jobs_overall": 5025,
+      "jobs_overall": 5031,
       "jobs_ai": 11,
-      "jobs_last_30d": 61
+      "jobs_last_30d": 65
     }
   },
   "request_log": [
@@ -141,7 +141,7 @@
         "page": 0
       },
       "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":193,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1051048759,\"job_title\":\"Finance Manager, AI & Research FP&A\",\"url\":\"https://careers.amd.com/careers-home/jobs/106358?lang=en-us\",\"date_posted\":\"2026-12-15\",\"has_blurred_data\":false,\"company\":\"AMD\",\"final_url\":\"https://careers.amd.com/careers-home/jobs/106358?lang=en-us\",\"source_url\":\"https://www.theladders.com/job/90334539\",\"location\":\"Santa Clara, CA\",\"short_location\":\"Santa Clara, CA\",\"long_location\":\"Santa Clara, CA\",\"state_code\":\"CA\",\"latitude\":37.35411071777344,\"longitude\":-121.95523834228516,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-15T23:09:24.450000Z\",\"closed_at\":null,\"company_domain\":\"amd.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"amd\",\"sap\",\"microsoft-excel\",\"power-bi\"],\"keyword_slugs\":[\"artificial-intelligence\",\"amd\",\"mergers-and-acquisitions\",\"reporting-and-disclosure\",\"adaptive-project-management-and-reporting\",\"planning-and-forecasting\",\"electrical-engineering-and-planning\",\"planning-and-design\",\"financial-data\",\"supply-management\",\"logistics-and-procurement\",\"testing-and-analysis\",\"operating-expense\",\"sap\",\"graphics-processing-unit-gpu\",\"gpu-clusters\",\"recruiting-career-management\",\"employee-attrition\",\"training-and-development\",\"purchase-order\",\"sarbanes-oxley-compliance-sox\",\"performance-indicator\",\"continuous-improvement-process-cip\",\"ai-infrastructure\",\"financial-forecasting\",\"scenario-planning\",\"microsoft-excel\",\"power-and-cooling\",\"power-bi\",\"business-intelligence\",\"generally-accepted-accounting-principles-gaap\",\"internal-controls\",\"cost-per-action-cpa\",\"mba-programs\"],\"description\":\"**THE ROLE:**   \\n  \\nAMD recently completed its acquisition of World Labs, a company that builds advanced AI models that generate, reconstruct and simulate interactive 3D environments. AMD also has an existing Research's organization that works to develop AMD's future compute roadmaps and platforms.   \\n  \\nThe Finance Manager will be the dedicated finance business partner for World Labs organization and existing AMD Research organization, reporting to the Director of Finance. This person will bring World Labs onto AMD's planning, accounting and reporting processes. The Finance Manager reviews financial data, performs strategic analyses and provides insights that help business leaders plan effectively and deliver results. This is a highly visible, hands-on role that partners with business leaders, Corporate FP&A, Accountin"
+      "body_snippet": "{\"metadata\":{\"total_results\":199,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1053961088,\"job_title\":\"LLM Inference Optimisation Intern\",\"url\":\"https://www.linkedin.com/jobs/view/4501182988/\",\"date_posted\":\"2026-12-16\",\"has_blurred_data\":false,\"company\":\"AMD\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4501182988/\",\"location\":\"Helsinki, Uusimaa\",\"short_location\":\"Helsinki, Uusimaa\",\"long_location\":\"Helsinki, Uusimaa\",\"state_code\":\"01\",\"latitude\":60.16952133178711,\"longitude\":24.935449600219727,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"Finland\",\"country_codes\":[\"FI\"],\"country_code\":\"FI\",\"cities\":[],\"continents\":[],\"seniority\":\"junior\",\"discovered_at\":\"2026-12-16T16:50:59.213000Z\",\"closed_at\":null,\"company_domain\":\"amd.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"benchmark\",\"vllm\",\"python\",\"pytorch\",\"docker\",\"git\",\"sglang\",\"meta-llama\",\"cplusplus\"],\"keyword_slugs\":[\"large-language-model-llm\",\"internships\",\"benchmarking\",\"benchmark\",\"vllm\",\"monitor-and-analyze-performance\",\"open-source\",\"training-and-development\",\"computer-science\",\"python\",\"pytorch\",\"docker\",\"git\",\"linux\",\"sglang\",\"meta-llama\",\"graphics-processing-unit-gpu\",\"credentialing-profiling\",\"testing-and-analysis\",\"cplusplus\",\"artificial-intelligence\"],\"description\":\"**ADVANCE YOUR CAREER. ADVANCE THE WORLD.**\\nAt AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future.\\n  \\n  \\nWhether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Join us and, together, we\u2019ll advance your career.\\n  \\n  \\nAs an AMD AIG Silo Intern, you\u2019ll be placed at the epicenter of the AI ecosystem, working alongside experts and industry pioneers. You\u2019ll do important work, learn new skills, expand your network, and gain real-world experience on projects that impact millions of end-users worldwide.\\n  \\n  \\n**Job Details**\\n\\n- Location: Helsinki, Finland\\n- Onsite/Hybrid: This role requires the student to work full time, on site in Helsinki, throughout the internship.\\n- Duration: April - June 2027 (three-month fixed-term contract)\\n\\n**What You Will Be Doing**\\nWe are seeking a highly motivated intern to join AMD\u2019s vLLM FENIX team, focusing on improving large language model (LLM) inference performance on AMD hardware. In this role, you will gain h"
     },
     {
       "payload": {
