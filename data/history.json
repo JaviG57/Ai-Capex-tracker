@@ -20699,5 +20699,236 @@
       }
     },
     "summary": "The capex numbers remain the real story, and they still show acceleration, not cooling. The hyperscalers' latest quarters (all through September 30) show Amazon's capex up 42.5% QoQ and 120.1% YoY to $77.3bn, Google up 14.3% QoQ / 114.4% YoY to $51.4bn, Microsoft up 10% QoQ / 103% YoY to $39.4bn, and Meta up 12.7% QoQ / 80.3% YoY to $33.9bn \u2014 every one still growing spend at triple-digit YoY rates except Meta. CoreWeave's capex jumped 47% QoQ and 295% YoY to $9.4bn, and Oracle (fiscal quarter through November 30, the freshest print here) grew capex 8.2% QoQ but a striking 156.2% YoY to $30.8bn. Nvidia and Broadcom, by contrast, show capex surging off tiny bases (65.2% and 77.6% QoQ respectively) \u2014 real but immaterial next to the hyperscaler totals.\n\nToday is a weekend with essentially no new information: all 8-K counts are zero because the SEC doesn't accept weekend filings, and job-posting churn (new/closed) across Oracle, Dell, CoreWeave and Vertiv is near-zero for the same structural reason \u2014 none of this should be read as a filing lull or hiring freeze.\n\nLooking at 7d/30d trends instead, equities are broadly up: AMD +22%, ORCL +24%, ARM +24.4%, CRWV +36.2% over seven days, consistent with a sector-wide risk-on week rather than any single catalyst. On hiring, Microsoft's open postings are down 13.2% over 30 days and Meta's down a smaller amount at the weekly cadence, while Oracle"
+  },
+  {
+    "date": "2026-12-21",
+    "companies": {
+      "MSFT": {
+        "jobs_overall": 2027,
+        "jobs_ai": null,
+        "jobs_source": "ms_careers_browser",
+        "jobs_approx": true,
+        "stock_price": 458.76,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 223000,
+        "headcount_as_of": "2026-06-30",
+        "warn_notices_90d": 1,
+        "warn_employees_90d": 277
+      },
+      "GOOGL": {
+        "jobs_overall": 0,
+        "jobs_ai": 0,
+        "jobs_last_30d": 0,
+        "stock_price": 290.16,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 190820,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AMZN": {
+        "stock_price": 269.62,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 1576000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 2,
+        "warn_employees_90d": 216
+      },
+      "META": {
+        "jobs_overall": 2760,
+        "jobs_ai": 440,
+        "jobs_source": "metacareers_browser",
+        "jobs_approx": true,
+        "stock_price": 722.49,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 78865,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "NVDA": {
+        "stock_price": 141.44,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 42000,
+        "headcount_as_of": "2026-01-25",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AVGO": {
+        "stock_price": 399.79,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 31000,
+        "headcount_as_of": "2026-11-01",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "AMD": {
+        "jobs_overall": 33682,
+        "jobs_ai": 186,
+        "jobs_last_30d": 1136,
+        "stock_price": 504.94,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 31000,
+        "headcount_as_of": "2025-12-27",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "TSM": {
+        "jobs_overall": 5049,
+        "jobs_ai": 11,
+        "jobs_last_30d": 67,
+        "stock_price": 358.04,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 103073,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ASML": {
+        "jobs_overall": 18584,
+        "jobs_ai": 57,
+        "jobs_last_30d": 863,
+        "stock_price": 1408.56,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 42416,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ARM": {
+        "stock_price": 197.2,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 9584,
+        "headcount_as_of": "2026-03-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ORCL": {
+        "jobs_overall": 3386,
+        "jobs_ai": 72,
+        "jobs_source": "oracle",
+        "jobs_new": 74,
+        "jobs_closed": 102,
+        "stock_price": 120.98,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 141000,
+        "headcount_as_of": "2026-05-31",
+        "warn_notices_90d": 1,
+        "warn_employees_90d": 359
+      },
+      "DELL": {
+        "jobs_overall": 667,
+        "jobs_ai": 47,
+        "jobs_source": "oracle",
+        "jobs_new": 16,
+        "jobs_closed": 30,
+        "stock_price": 355.68,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 97000,
+        "headcount_as_of": "2026-01-30",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "SMCI": {
+        "stock_price": 26.45,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 7000,
+        "headcount_as_of": "2026-06-30",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "CRWV": {
+        "jobs_overall": 334,
+        "jobs_ai": 11,
+        "jobs_source": "greenhouse",
+        "jobs_new": 10,
+        "jobs_closed": 6,
+        "stock_price": 54.86,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 2189,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "DLR": {
+        "stock_price": 172.42,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 4282,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "EQIX": {
+        "stock_price": 1055.02,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 13716,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "VRT": {
+        "jobs_overall": 2389,
+        "jobs_ai": 33,
+        "jobs_source": "oracle",
+        "jobs_new": 50,
+        "jobs_closed": 44,
+        "stock_price": 195.08,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 34000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      },
+      "ETN": {
+        "jobs_overall": 60584,
+        "jobs_ai": 10,
+        "jobs_last_30d": 4583,
+        "stock_price": 337.04,
+        "price_date": "2026-12-21",
+        "sec_8k_filings_today": 0,
+        "headcount": 97000,
+        "headcount_as_of": "2025-12-31",
+        "warn_notices_90d": 0,
+        "warn_employees_90d": 0
+      }
+    },
+    "macro": {
+      "pytorch/pytorch": {
+        "commits_last_24h": 45
+      },
+      "huggingface/transformers": {
+        "commits_last_24h": 9
+      },
+      "vllm-project/vllm": {
+        "commits_last_24h": 77
+      },
+      "ggerganov/llama.cpp": {
+        "commits_last_24h": 26
+      },
+      "NVIDIA/TensorRT-LLM": {
+        "commits_last_24h": 73
+      },
+      "microsoft/DeepSpeed": {
+        "commits_last_24h": 8
+      }
+    },
+    "summary": "The capex numbers settle any debate about whether the buildout is cooling: it isn't. For the September quarter, Amazon spent $77.26bn (+42.5% QoQ, +120.1% YoY), Google $51.35bn (+114.4% YoY), Microsoft $39.37bn (+103.0% YoY), and Meta $33.94bn (+80.3% YoY) \u2014 all four hyperscalers still accelerating growth, not just growing. Oracle's November-quarter capex hit $30.82bn, up 156.2% YoY, and CoreWeave's $9.44bn is up 295.2% YoY on a 47% QoQ jump. Nvidia's capex is tiny in absolute terms ($4.42bn) but grew 170.3% YoY as it builds out its own infrastructure. The supply-chain outlier is AMD, where capex actually fell 19.8% QoQ even as YoY growth remains 151.2% \u2014 worth watching for deceleration signs next quarter, alongside Dell (-20.5% QoQ) and ARM, whose capex collapsed 63.5% QoQ and is now down 47.8% YoY.\n\nEquities are broadly catching a bid: AMD is up 20.1% over seven days, Oracle 24.5%, ARM 25.6%, CoreWeave 34.6%, and Supermicro 22.6%, with Broadcom up 14% on the week and 17% over 30 days \u2014 a synchronized rally across chip and infrastructure names that doesn't obviously track any single capex print.\n\nHiring tells a more cautious story at the hyperscalers specifically: Microsoft's open postings are down 13.6% over 30 days, Meta's AI-tagged postings down 8.3% on the week (and down 4.3% today alone), and Dell's AI postings off 17.5%"
   }
 ]
