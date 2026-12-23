@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:51:18.324291Z",
+  "generated_at": "2026-12-23T17:44:27.688903Z",
   "lookback_days": 365,
   "states_ok": 34,
   "states_total": 44,
@@ -28,7 +28,7 @@
     "mi": "no output (exit 1): packages/warn/scrapers/mi.py\", line 120, in scrape\n    line[translations[title]] = content\n         ~~~~~~~~~~~~^^^^^^^\nKeyError: 'First layoff date'\n",
     "mo": "ok",
     "ms": "no output (exit 1): y\", line 5, in <module>\n    import camelot  # pip install camelot-py==1.0.9 for now\n    ^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'camelot'\n",
-    "mt": "timeout",
+    "mt": "ok",
     "nd": "ok",
     "ne": "ok",
     "nj": "ok",
@@ -41,7 +41,7 @@
     "ri": "ok",
     "sc": "ok",
     "sd": "ok",
-    "tn": "ok",
+    "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
     "tx": "ok",
     "ut": "ok",
     "va": "ok",
@@ -1752,21 +1752,6 @@
         "layoff_or_closure": "Layoff Permanent",
         "county": "San Mateo County",
         "source_file": "warn-report-for-7-1-25-to-6-30-26.pdf"
-      }
-    },
-    {
-      "ticker": "META",
-      "state": "WA",
-      "date": "2025-12-22",
-      "employees_affected": 101,
-      "raw": {
-        "Company": "Meta Platforms, Inc",
-        "Location": "Seattle, Bellevue, Redmond",
-        "Layoff Start Date": "12/22/2025",
-        "# of Workers": "101",
-        "Closure Layoff": "Layoff",
-        "Type of Layoff": "Permanent",
-        "Received Date": "10/23/2025"
       }
     }
   ]
