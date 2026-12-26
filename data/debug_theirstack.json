@@ -1,40 +1,112 @@
 {
   "error": null,
   "companies_queried": [
+    "GOOGL",
+    "AMD",
+    "TSM",
     "ASML",
-    "ARM",
-    "SMCI",
-    "DLR",
-    "ETN"
+    "ARM"
   ],
   "jobs_returned": {
+    "GOOGL": {
+      "jobs_overall": 122586,
+      "jobs_ai": 1222,
+      "jobs_last_30d": 8001
+    },
+    "AMD": {
+      "jobs_overall": 33682,
+      "jobs_ai": 162,
+      "jobs_last_30d": 920
+    },
+    "TSM": {
+      "jobs_overall": 5057,
+      "jobs_ai": 12,
+      "jobs_last_30d": 66
+    },
     "ASML": {
-      "jobs_overall": 18653,
-      "jobs_ai": 55,
-      "jobs_last_30d": 885
+      "jobs_overall": 18657,
+      "jobs_ai": 51,
+      "jobs_last_30d": 820
     },
     "ARM": {
-      "jobs_overall": 11625,
-      "jobs_ai": 78,
-      "jobs_last_30d": 344
-    },
-    "SMCI": {
-      "jobs_overall": 6101,
-      "jobs_ai": 5,
-      "jobs_last_30d": 176
-    },
-    "DLR": {
-      "jobs_overall": 4610,
-      "jobs_ai": 7,
-      "jobs_last_30d": 226
-    },
-    "ETN": {
-      "jobs_overall": 61011,
-      "jobs_ai": 10,
-      "jobs_last_30d": 4618
+      "jobs_overall": 11627,
+      "jobs_ai": 76,
+      "jobs_last_30d": 322
     }
   },
   "request_log": [
+    {
+      "payload": {
+        "company_domain_or": [
+          "google.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":1222,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1087073291,\"job_title\":\"Software Engineer lll, AI-First Software Engineer, Commerce\",\"url\":\"https://de.jobsyn.org/1cae7dbed64e4398b439f134e470262c5087?utm_medium=adzuna&utm_source=adzuna\",\"date_posted\":\"2026-12-25\",\"has_blurred_data\":false,\"company\":\"Google\",\"final_url\":\"https://de.jobsyn.org/1cae7dbed64e4398b439f134e470262c5087?utm_medium=adzuna&utm_source=adzuna\",\"source_url\":\"https://www.adzuna.co.uk/jobs/details/6021443316\",\"location\":\"London\",\"short_location\":\"London\",\"long_location\":\"London\",\"state_code\":\"ENG\",\"latitude\":51.50852966308594,\"longitude\":-0.12574000656604767,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United Kingdom\",\"country_codes\":[\"GB\"],\"country_code\":\"GB\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-26T07:52:00.917000Z\",\"closed_at\":null,\"company_domain\":\"goo.gle\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[],\"easy_apply\":null,\"technology_slugs\":[\"typescript\",\"microsoft-typescript\",\"nodejs\",\"react\",\"kotlin\",\"golang\",\"postgresql\",\"redis\",\"microsoft-graph\",\"dist\"],\"keyword_slugs\":[\"artificial-intelligence\",\"mentoring\",\"coaching-mentoring\",\"software-development\",\"training-and-development\",\"programming-languages\",\"generative-artificial-intelligence-generative-ai\",\"large-language-model-llm\",\"diffusion-models\",\"use-case\",\"web-applications\",\"data-processing\",\"machine-learning\",\"ecommerce\",\"distributed-computing\",\"virtualization\",\"typescript\",\"microsoft-typescript\",\"nodejs\",\"react-js\",\"react\",\"kotlin\",\"golang\",\"distribution-and-storage\",\"data-storage\",\"postgresql\",\"postgres\",\"redis\",\"internet-search\",\"search-and-retrieval\",\"sensors-test-measurement\",\"ruby-on-rails\",\"microsoft-graph\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"policies-and-practices\",\"debugging\",\"employment-applications\",\"privacy-policy\",\"affirmative-action\",\"recruiting-career-management\",\"board-of-directors\",\"dist\",\"hotels-accommodations\"],\"description\":\"Software Engineer lll, AI-First Software Engineer, Commerce Share Software Engineer lll, AI-First Software Engineer, Commerce \\\\_corporate\\\\_fare\\\\_ Google \\\\_place\\\\_ London, UK\\n\\\\*\\\\*Mid\\\\*\\\\* Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.\\nShare Software Engineer lll, AI-First Software Engineer, Commerce \\\\_info\\\\_outline\\\\_ XIn most instances, this position requires in-person interviews as part of the hiring process.\\n\\\\*\\\\*Minimum qualifications:\\\\*\\\\*\\n+ Bachelor's degree or equivalent practical experience.\\n+ 2 "
+    },
+    {
+      "payload": {
+        "company_domain_or": [
+          "amd.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":162,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":1058011671,\"job_title\":\"Senior AI Inference Engineer\",\"url\":\"https://www.linkedin.com/jobs/view/4502015278/\",\"date_posted\":\"2026-12-17\",\"has_blurred_data\":false,\"company\":\"AMD\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4502015278/\",\"location\":\"Shanghai, Shanghai\",\"short_location\":\"Shanghai, Shanghai\",\"long_location\":\"Shanghai, Shanghai\",\"state_code\":\"31\",\"latitude\":31.222219467163086,\"longitude\":121.45806121826172,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"China\",\"country_codes\":[\"CN\"],\"country_code\":\"CN\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-17T17:51:50.724000Z\",\"closed_at\":\"2026-12-19T21:54:55Z\",\"company_domain\":\"amd.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"triton\",\"c10\",\"cplusplus\",\"python\",\"cuda\"],\"keyword_slugs\":[\"artificial-intelligence\",\"graphics-processing-unit-gpu\",\"triton\",\"credentialing-profiling\",\"c10\",\"cplusplus\",\"python\",\"cuda\",\"large-language-model-llm\"],\"description\":\"**ADVANCE YOUR CAREER. ADVANCE THE WORLD.**\\nAt AMD, we believe technology has the power to solve the world\u2019s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future.\\n  \\n  \\nWhether you\u2019re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger \u2014 technology that moves the world forward. Join us and, together, we\u2019ll advance your career.\\n  \\n  \\n**\u5c97\u4f4d\u804c\u8d23\uff1a**\\n\\n- \u9762\u5411\u5927\u6a21\u578b\u63a8\u7406\u573a\u666f\u8fdb\u884c GPU Kernel \u5f00\u53d1\u4e0e\u6027\u80fd\u4f18\u5316\uff0c\u5305\u62ec GEMM\u3001Attention\u3001MoE \u7b49\u6838\u5fc3\u7b97\u5b50\u3002\\n- \u53c2\u4e0e Kernel Agent / \u81ea\u52a8\u5316\u4f18\u5316\u7cfb\u7edf\u7814\u53d1\uff0c\u5b9e\u73b0 Kernel \u81ea\u52a8\u751f\u6210\u3001\u6027\u80fd\u5206\u6790\u3001\u81ea\u52a8\u8c03\u4f18\u548c\u7ed3\u679c\u9a8c\u8bc1\u3002\\n- \u4f7f\u7528 Triton\u3001HIP\u3001CK\u3001AITER \u7b49\u6280\u672f\u8fdb\u884c Kernel \u5f00\u53d1\u3001profiling \u548c\u6027\u80fd\u8c03\u4f18\u3002\\n- \u5206\u6790 Kernel \u7684\u8ba1\u7b97\u3001\u8bbf\u5b58\u548c\u5e76\u884c\u6548\u7387\u74f6\u9888\uff0c\u5e76\u901a\u8fc7 tiling\u3001fusion \u7b49\u65b9\u5f0f\u63d0\u5347\u6027\u80fd\u3002\\n\\n**\u4e13\u4e1a\u8981\u6c42\uff1a**\\n\\n- \u8ba1\u7b97\u673a\u3001\u8f6f\u4ef6\u5de5\u7a0b\u3001\u4eba\u5de5\u667a\u80fd\u3001\u9ad8\u6027\u80fd\u8ba1\u7b97\u7b49\u76f8\u5173\u4e13\u4e1a\u7855\u58eb\u6216\u535a\u58eb\uff1b\\n- \u719f\u6089 C/C++\u3001Python\uff0c\u5177\u5907\u8f83\u597d\u7684\u7f16\u7a0b\u548c\u95ee\u9898\u5206\u6790\u80fd\u529b\u3002\\n- \u6709 CUDA\u3001CuteDSL\u3001HIP\u3001Triton \u6216\u5176\u4ed6 GPU \u7f16\u7a0b\u7ecf\u9a8c\u8005\u4f18\u5148\u3002\\n- \u6709\u9ad8\u6027\u80fd\u8ba1\u7b97\u3001\u5927\u6a21\u578b\u63a8\u7406\u4f18\u5316\u76f8\u5173\u9879\u76ee\u6216\u7814\u7a76\u7ecf\u9a8c\u8005\u4f18\u5148\u3002\\n- \u5bf9 LLM Coding Agent \u611f\u5174\u8da3\u8005\u4f18\u5148\u3002\\n\\n*Benefits offered are described:*\\nAMD benefits at a glance.\\n  \\n  \\n*AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, mili"
+    },
+    {
+      "payload": {
+        "company_domain_or": [
+          "tsmc.com"
+        ],
+        "job_title_or": [
+          "machine learning",
+          "artificial intelligence",
+          "ai engineer",
+          "ai research",
+          "llm",
+          "generative ai",
+          "deep learning",
+          "ml engineer",
+          "ml infrastructure"
+        ],
+        "posted_at_max_age_days": 60,
+        "include_total_results": true,
+        "limit": 1,
+        "page": 0
+      },
+      "status_code": 200,
+      "body_snippet": "{\"metadata\":{\"total_results\":12,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1080844231,\"job_title\":\"AI Robotics Research and Development Manager\",\"url\":\"https://www.linkedin.com/jobs/view/4497898957/\",\"date_posted\":\"2026-12-24\",\"has_blurred_data\":false,\"company\":\"TSMC\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4497898957/\",\"location\":\"Hsinchu City,\",\"short_location\":\"Hsinchu City,\",\"long_location\":\"Hsinchu City,\",\"state_code\":\"00\",\"latitude\":24.0,\"longitude\":121.0,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"Taiwan, Province of China\",\"country_codes\":[\"TW\"],\"country_code\":\"TW\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-24T09:21:42.963000Z\",\"closed_at\":null,\"company_domain\":\"tsmc.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"wellspring\"],\"keyword_slugs\":[\"artificial-intelligence\",\"research-and-development-test\",\"training-and-development\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"systems-integration\",\"failure-mode-and-effects-analysis-fmea\",\"insurance-consulting-and-technology\",\"electrical-engineering-and-planning\",\"embedded-control-automation\",\"i-o-memory-peripheral-connectors\",\"international-organization-for-standardization-iso\",\"laws-and-regulations\",\"vendor-management\",\"supplier-management\",\"technology-stack\",\"wellspring\",\"policies-and-practices\"],\"description\":\"Established in 1987 and headquartered in Taiwan, TSMC pioneered the pure-play foundry business model with an exclusive focus on manufacturing its customers\u2019 products. As of 2024, TSMC serves more than 500 customers and manufactures over 11,000 products for high-performance computing, smartphones, the Internet of Things (IoT), automotive, and digital consumer electronics. It is the world\u2019s largest provider of logic ICs, with an annual capacity of over 17 million 12-inch equivalent wafers in 2025. TSMC operates fabs in Taiwan as well as manufacturing subsidiaries in Washington State, Japan and China, and the Company began construction on a specialty technology fab in Dresden, Germany, in 2024. In Arizona, TSMC is building three fabs, with the first starting 4nm production in 2025, the second by 2028, and the third by the end of the decade.\\n  \\n  \\n**Job Responsibilities**\\n\\n- Lead the full development lifecycle of automated robotics (design/control/maintenance) from concept and prototyping to high-volume manufacturing (HVM) introduction.\\n- Establish cross-disciplinary teams and development workflows spanning mechanical, control, software, and systems integration (including design review"
+    },
     {
       "payload": {
         "company_domain_or": [
@@ -57,7 +129,7 @@
         "page": 0
       },
       "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":55,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1059206479,\"job_title\":\"Generative AI developer\",\"url\":\"https://www.linkedin.com/jobs/view/4503903679/\",\"date_posted\":\"2026-12-18\",\"has_blurred_data\":false,\"company\":\"ASML\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4503903679/\",\"location\":\"San Jose, CA\",\"short_location\":\"San Jose, CA\",\"long_location\":\"San Jose, CA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":\"$147.5k - $244k per year\",\"salary_string_raw\":null,\"min_annual_salary\":147500,\"min_annual_salary_usd\":147500.0,\"max_annual_salary\":244000,\"max_annual_salary_usd\":244000.0,\"avg_annual_salary_usd\":195750.0,\"salary_currency\":\"USD\",\"salary_period\":\"year\",\"min_salary\":147500.0,\"max_salary\":244000.0,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-18T01:38:14.620000Z\",\"closed_at\":null,\"company_domain\":\"asml.com\",\"hiring_team\":[{\"first_name\":\"Abraham\",\"full_name\":\"Abraham Samuel\",\"linkedin_url\":\"https://www.linkedin.com/in/abrahamts/\",\"role\":\"Principal Recruiter - Changing the world one nanometer at a time @ASML\",\"image_url\":\"https://media.licdn.com/dms/image/v2/D5603AQEBGZBby9UFOQ/profile-displayphoto-shrink_800_800/B56ZQd37K8HIAk-/0/1735667987427?e=1752710400&v=beta&t=aJMTwLWUEw9OY1aHVp-sdQOzRHSCbcUNSzf4ENE2NVA\",\"thumbnail_url\":\"https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2\"}],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"python\"],\"keyword_slugs\":[\"generative-artificial-intelligence-generative-ai\",\"artificial-intelligence\",\"large-language-model-llm\",\"assessment-assessment-tools\",\"domain-expertise\",\"policies-and-practices\",\"insurance-consulting-and-technology\",\"technology-research\",\"agentic-ai\",\"training-and-development\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"opc\",\"social-media-optimization-smo\",\"service-management-and-orchestration-smo\",\"workflow\",\"automated-workflow\",\"workflow-automation\",\"debugging\",\"testing-and-analysis\",\"work-management\",\"knowledge-management\",\"education-training\",\"computer-science\",\"cyber-intelligence\",\"machine-learning\",\"software-development\",\"python\",\"intelligent-automation\",\"embedded-control-automation\",\"search-and-retrieval\",\"retrieval-augmented-generation-rag\",\"scalability\",\"automation-testing\",\"vector-database\",\"knowledge-graph\",\"planning-and-forecasting\",\"electrical-engineering-and-planning\",\"emerging-technologies\",\"automated-engineering\",\"salary-range\",\"market-data\",\"training-certification\",\"life-insurance\",\"401k\",\"sep-ira-401k\",\"retirement-savings-401-k\",\"holidays-seasonal-events\",\"laws-and-regulations\",\"diversity\",\"hotels-accommodations\"],\"description\":\"Introduction to the job\\n  \\n  \\nWe are seeking a"
+      "body_snippet": "{\"metadata\":{\"total_results\":51,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1059206479,\"job_title\":\"Generative AI developer\",\"url\":\"https://www.linkedin.com/jobs/view/4503903679/\",\"date_posted\":\"2026-12-18\",\"has_blurred_data\":false,\"company\":\"ASML\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4503903679/\",\"location\":\"San Jose, CA\",\"short_location\":\"San Jose, CA\",\"long_location\":\"San Jose, CA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":\"$147.5k - $244k per year\",\"salary_string_raw\":null,\"min_annual_salary\":147500,\"min_annual_salary_usd\":147500.0,\"max_annual_salary\":244000,\"max_annual_salary_usd\":244000.0,\"avg_annual_salary_usd\":195750.0,\"salary_currency\":\"USD\",\"salary_period\":\"year\",\"min_salary\":147500.0,\"max_salary\":244000.0,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-18T01:38:14.620000Z\",\"closed_at\":null,\"company_domain\":\"asml.com\",\"hiring_team\":[{\"first_name\":\"Abraham\",\"full_name\":\"Abraham Samuel\",\"linkedin_url\":\"https://www.linkedin.com/in/abrahamts/\",\"role\":\"Principal Recruiter - Changing the world one nanometer at a time @ASML\",\"image_url\":\"https://media.licdn.com/dms/image/v2/D5603AQEBGZBby9UFOQ/profile-displayphoto-shrink_800_800/B56ZQd37K8HIAk-/0/1735667987427?e=1752710400&v=beta&t=aJMTwLWUEw9OY1aHVp-sdQOzRHSCbcUNSzf4ENE2NVA\",\"thumbnail_url\":\"https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2\"}],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"python\"],\"keyword_slugs\":[\"generative-artificial-intelligence-generative-ai\",\"artificial-intelligence\",\"large-language-model-llm\",\"assessment-assessment-tools\",\"domain-expertise\",\"policies-and-practices\",\"insurance-consulting-and-technology\",\"technology-research\",\"agentic-ai\",\"training-and-development\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"opc\",\"social-media-optimization-smo\",\"service-management-and-orchestration-smo\",\"workflow\",\"automated-workflow\",\"workflow-automation\",\"debugging\",\"testing-and-analysis\",\"work-management\",\"knowledge-management\",\"education-training\",\"computer-science\",\"cyber-intelligence\",\"machine-learning\",\"software-development\",\"python\",\"intelligent-automation\",\"embedded-control-automation\",\"search-and-retrieval\",\"retrieval-augmented-generation-rag\",\"scalability\",\"automation-testing\",\"vector-database\",\"knowledge-graph\",\"planning-and-forecasting\",\"electrical-engineering-and-planning\",\"emerging-technologies\",\"automated-engineering\",\"salary-range\",\"market-data\",\"training-certification\",\"life-insurance\",\"401k\",\"sep-ira-401k\",\"retirement-savings-401-k\",\"holidays-seasonal-events\",\"laws-and-regulations\",\"diversity\",\"hotels-accommodations\"],\"description\":\"Introduction to the job\\n  \\n  \\nWe are seeking a"
     },
     {
       "payload": {
@@ -81,79 +153,7 @@
         "page": 0
       },
       "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":78,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1085247313,\"job_title\":\"Senior Software Engineer - AI Compiler\",\"url\":\"https://www.linkedin.com/jobs/view/4497528349/\",\"date_posted\":\"2026-12-25\",\"has_blurred_data\":false,\"company\":\"Arm\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4497528349/\",\"location\":\"Cambridge, England\",\"short_location\":\"Cambridge, England\",\"long_location\":\"Cambridge, England\",\"state_code\":\"ENG\",\"latitude\":52.20000076293945,\"longitude\":0.11666999757289886,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United Kingdom\",\"country_codes\":[\"GB\"],\"country_code\":\"GB\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-25T17:22:31.473000Z\",\"closed_at\":null,\"company_domain\":\"arm.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"cplusplus\",\"python\",\"vllm\",\"meta-llama\"],\"keyword_slugs\":[\"artificial-intelligence\",\"instructional-design-id\",\"machine-learning\",\"job-descriptions\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"cplusplus\",\"python\",\"sensors-test-measurement\",\"field-programmable-gate-arrays-fpgas\",\"training-and-development\",\"vllm\",\"testing-and-analysis\",\"monitor-and-analyze-performance\",\"meta-llama\",\"generative-artificial-intelligence-generative-ai\",\"neural-networks\",\"neural-processing-unit-npu\",\"graphics-processing-unit-gpu\",\"payouts\",\"recruiting-career-management\",\"hotels-accommodations\"],\"description\":\"**Job ID**\\n2026-19677\\n**Date posted**\\n04/12/2026\\n**Location**\\nCambridge, United Kingdom\\n**Category**\\nMachine Learning\\n  \\n  \\n**Job Description**\\nArm's Central Technology Machine Learning Group is looking for highly motivated and creative software engineers to join the ML compiler development team!\\n  \\n  \\nYou would join our diverse and dedicated team shaping the future of AI on Arm's platforms. We work on all aspects of ML graph compilation - model ingestion, low-level hardware programming, efficient memory allocation and performance optimisation.\\n  \\n  \\n**Responsibilities**\\nYou will contribute to the design and implementation of an AI/ML compiler and ensure that it integrates well with rest of our ML software stack.\\n  \\n  \\nWe are looking for an engineer who has a desire to build knowledge, learn new skills, can adapt to a constantly evolving environment and who enjoys complex problem solving. Given the impact and reach of this technology, you\u2019ll have an opportunity to collaborate with specialists across the company.\\n  \\n  \\n**Required Skills And Experience**\\n\\n- Experience with the whole software lifecycle -"
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "supermicro.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":5,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1078910190,\"job_title\":\"Sr. System Engineer - AI/GPU Platforms & Customer Solutions\",\"url\":\"https://www.careerjet.com/jobad/us59d08c0129b6624f011196887729088f\",\"date_posted\":\"2026-12-22\",\"has_blurred_data\":false,\"company\":\"Supermicro\",\"final_url\":null,\"source_url\":\"https://www.careerjet.com/jobad/us59d08c0129b6624f011196887729088f\",\"location\":\"San Jose, CA\",\"short_location\":\"San Jose, CA\",\"long_location\":\"San Jose, CA\",\"state_code\":\"CA\",\"latitude\":37.33938980102539,\"longitude\":-121.89495849609375,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":\"$150k - $170k per year\",\"salary_string_raw\":\"US$150,000-170,000 per year\",\"min_annual_salary\":150000,\"min_annual_salary_usd\":150000.0,\"max_annual_salary\":170000,\"max_annual_salary_usd\":170000.0,\"avg_annual_salary_usd\":160000.0,\"salary_currency\":\"USD\",\"salary_period\":\"year\",\"min_salary\":150000.0,\"max_salary\":170000.0,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-23T20:23:14.063000Z\",\"closed_at\":null,\"company_domain\":\"supermicro.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":null,\"technology_slugs\":[\"nodejs\",\"python\",\"careerjet\"],\"keyword_slugs\":[\"artificial-intelligence\",\"graphics-processing-unit-gpu\",\"instructional-design-id\",\"mechanical-enclosures-assembly\",\"central-processing-unit-cpu\",\"motherboard\",\"i-o-memory-peripheral-connectors\",\"distribution-and-storage\",\"networking-telecommunications\",\"power-and-cooling\",\"proof-of-concept\",\"proof-of-concept-poc\",\"firmware\",\"ai-infrastructure\",\"workflow\",\"training-certification\",\"education-training\",\"training-and-development\",\"benchmarking\",\"freight-rate-analysis-benchmarking\",\"vehicle-modification-tuning\",\"testing-and-analysis\",\"use-case\",\"system-configuration-sc\",\"customer-facing\",\"sensors-test-measurement\",\"planning-and-design\",\"visual-art-design\",\"nodejs\",\"linux\",\"debugging\",\"scripting\",\"python\",\"product-development-and-design\",\"electrical-engineering-and-planning\",\"cyber-essentials-ce\",\"computer-science\",\"supercomputing\",\"high-performance-computing\",\"data-center\",\"server-farms\",\"hybrid-ai\",\"salary-range\",\"equal-employment-opportunity-eeo\",\"careerjet\"],\"description\":\"Job Req ID: 30002  \\n   \\n About Supermicro:  \\n   \\n Supermicro\u00ae is a Top Tier provider of advanced server, storage, and networking solutions for Data Center, Cloud Computing, Enterprise IT, Hadoop/ Big Data, Hyperscale, HPC and IoT/Embedded customers worldwide. We are the #5 fastest growing company among the Silicon Valley Top 50 technology firms. Our unprecedented global expansion has provided us with the opportunity to offer a large number of new positions to the technology community. We seek talented, passionate, and committed engineers, technologists, and business leaders to join us.  \\n   \\n **"
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "digitalrealty.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":7,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":955252651,\"job_title\":\"Senior AI Engineer\",\"url\":\"https://www.linkedin.com/jobs/view/4491810116/\",\"date_posted\":\"2026-11-18\",\"has_blurred_data\":false,\"company\":\"Digital Realty\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4491810116/\",\"location\":\"Denver, CO\",\"short_location\":\"Denver, CO\",\"long_location\":\"Denver, CO\",\"state_code\":\"CO\",\"latitude\":39.73915100097656,\"longitude\":-104.98470306396484,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United States\",\"country_codes\":[\"US\"],\"country_code\":\"US\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-11-18T18:27:50.699000Z\",\"closed_at\":\"2026-11-20T18:34:51Z\",\"company_domain\":\"digitalrealty.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"python\",\"fastapi\",\"microsoft-fabric\",\"postgresql\",\"graphql\",\"opentelemetry\",\"microsoft-azure\",\"azure-monitor\",\"azure-application-insights\",\"azure-search\",\"openai\",\"power-virtual-agents\"],\"keyword_slugs\":[\"artificial-intelligence\",\"job-descriptions\",\"moving-average\",\"non-disclosure-agreement-nda\",\"certificate-authority-ca\",\"federated-learning-fl\",\"availability-zones\",\"search-and-retrieval\",\"retrieval-augmented-generation-rag\",\"sql\",\"ai-platform\",\"python\",\"fastapi\",\"authentication\",\"testing-and-analysis\",\"automation-testing\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"routing-and-switching\",\"microsoft-fabric\",\"data-lakehouse\",\"postgresql\",\"postgres\",\"graphql\",\"master-data\",\"data-platform\",\"enterprise-ai\",\"large-language-model-llm\",\"customer-intelligence-ci\",\"continuous-integration\",\"ci-cd\",\"planning-and-forecasting\",\"electrical-engineering-and-planning\",\"compliance\",\"use-case\",\"data-access\",\"enterprise-application-security\",\"application-security\",\"web-application-security\",\"secrets-management\",\"least-privilege\",\"web-application-firewall-waf\",\"cloud-security\",\"cloud-infrastructure-security\",\"observability\",\"opentelemetry\",\"microsoft-azure\",\"azure-monitor\",\"azure-application-insights\",\"application-insights\",\"network-latency\",\"mentoring\",\"generative-artificial-intelligence-generative-ai\",\"application-programming-interface-api\",\"training-and-development\",\"networking-telecommunications\",\"api-management\",\"data-engineering\",\"coaching-mentoring\",\"computer-science\",\"azure-search\",\"openai\",\"power-virtual-agents\",\"ai-governance\",\"data-center\",\"server-farms\",\"insurance-consulting-and-technology\",\"environment-health-and-safety-hsse\",\"health-and-safety\",\"workplace-safety\",\"salary-range\",\"education-training\",\"training-certification\""
-    },
-    {
-      "payload": {
-        "company_domain_or": [
-          "eaton.com"
-        ],
-        "job_title_or": [
-          "machine learning",
-          "artificial intelligence",
-          "ai engineer",
-          "ai research",
-          "llm",
-          "generative ai",
-          "deep learning",
-          "ml engineer",
-          "ml infrastructure"
-        ],
-        "posted_at_max_age_days": 60,
-        "include_total_results": true,
-        "limit": 1,
-        "page": 0
-      },
-      "status_code": 200,
-      "body_snippet": "{\"metadata\":{\"total_results\":10,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":2},\"data\":[{\"id\":996203533,\"job_title\":\"AI Engineer - MDM\",\"url\":\"https://career41.sapsf.com/career?career_job_req_id=74532&career_ns=job_listing&company=eatoncorpo&jobPipeline=Indeed&lang=en_US\",\"date_posted\":\"2026-12-02\",\"has_blurred_data\":false,\"company\":\"Eaton\",\"final_url\":\"https://career41.sapsf.com/career?career_job_req_id=74532&career_ns=job_listing&company=eatoncorpo&jobPipeline=Indeed&lang=en_US\",\"source_url\":\"https://indeed.com/viewjob?jk=3e78e375e8fd8340\",\"location\":\"Pune, Maharashtra\",\"short_location\":\"Pune, Maharashtra\",\"long_location\":\"Pune, Maharashtra\",\"state_code\":\"MH\",\"latitude\":18.51874351501465,\"longitude\":73.86022186279297,\"postal_code\":null,\"remote\":false,\"hybrid\":false,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"India\",\"country_codes\":[\"IN\"],\"country_code\":\"IN\",\"cities\":[],\"continents\":[],\"seniority\":\"mid_level\",\"discovered_at\":\"2026-12-02T08:34:51.816000Z\",\"closed_at\":null,\"company_domain\":\"eaton.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[],\"easy_apply\":true,\"technology_slugs\":[\"python\",\"snowflake\",\"power-bi\",\"sap\",\"successfactors\"],\"keyword_slugs\":[\"artificial-intelligence\",\"master-data-management-mdm\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"master-data\",\"data-management\",\"data-quality\",\"information-technology\",\"continuous-improvement-process-cip\",\"reporting-and-disclosure\",\"adaptive-project-management-and-reporting\",\"workflow\",\"testing-and-analysis\",\"responsible-ai\",\"data-privacy-and-protection\",\"cyber-security\",\"access-control\",\"human-in-the-loop-hitl\",\"insurance-consulting-and-technology\",\"computer-science\",\"data-science\",\"machine-learning\",\"analytics\",\"data-analytics\",\"data-governance\",\"product-data-management\",\"generative-artificial-intelligence-generative-ai\",\"prompt-engineering\",\"product-information-management-pim\",\"product-information-management\",\"privileged-identity-management-pim\",\"database-migration-and-conversion\",\"data-migration\",\"python\",\"sql\",\"snowflake\",\"power-and-cooling\",\"power-bi\",\"business-intelligence\",\"sap\",\"automated-workflow\",\"workflow-automation\",\"training-and-development\",\"personal-development\",\"successfactors\"],\"description\":\"## **What you\u2019ll do:**\\n\\nThis position will be responsible for developing and maintaining AI-enablement capabilities to support Master Data Management processes, with a focus on improving data quality, consistency, completeness, automation, and stewardship effectiveness for data used across Eaton\u2019s enterprise systems, digital platforms, analytics, and business initiatives.\\n\\n\\\"\u2022 Design, develop, and maintain AI-enabled solutions to support master data management,"
+      "body_snippet": "{\"metadata\":{\"total_results\":76,\"truncated_results\":0,\"truncated_companies\":0,\"total_companies\":1},\"data\":[{\"id\":1085247313,\"job_title\":\"Senior Software Engineer - AI Compiler\",\"url\":\"https://www.linkedin.com/jobs/view/4497528349/\",\"date_posted\":\"2026-12-25\",\"has_blurred_data\":false,\"company\":\"Arm\",\"final_url\":null,\"source_url\":\"https://www.linkedin.com/jobs/view/4497528349/\",\"location\":\"Cambridge, England\",\"short_location\":\"Cambridge, England\",\"long_location\":\"Cambridge, England\",\"state_code\":\"ENG\",\"latitude\":52.20000076293945,\"longitude\":0.11666999757289886,\"postal_code\":null,\"remote\":false,\"hybrid\":true,\"salary_string\":null,\"salary_string_raw\":null,\"min_annual_salary\":null,\"min_annual_salary_usd\":null,\"max_annual_salary\":null,\"max_annual_salary_usd\":null,\"avg_annual_salary_usd\":null,\"salary_currency\":null,\"salary_period\":null,\"min_salary\":null,\"max_salary\":null,\"countries\":[],\"country\":\"United Kingdom\",\"country_codes\":[\"GB\"],\"country_code\":\"GB\",\"cities\":[],\"continents\":[],\"seniority\":\"senior\",\"discovered_at\":\"2026-12-25T17:22:31.473000Z\",\"closed_at\":null,\"company_domain\":\"arm.com\",\"hiring_team\":[],\"reposted\":false,\"date_reposted\":null,\"employment_statuses\":[\"full_time\"],\"easy_apply\":false,\"technology_slugs\":[\"cplusplus\",\"python\",\"vllm\",\"meta-llama\"],\"keyword_slugs\":[\"artificial-intelligence\",\"instructional-design-id\",\"machine-learning\",\"job-descriptions\",\"planning-and-design\",\"visual-art-design\",\"product-development-and-design\",\"cplusplus\",\"python\",\"sensors-test-measurement\",\"field-programmable-gate-arrays-fpgas\",\"training-and-development\",\"vllm\",\"testing-and-analysis\",\"monitor-and-analyze-performance\",\"meta-llama\",\"generative-artificial-intelligence-generative-ai\",\"neural-networks\",\"neural-processing-unit-npu\",\"graphics-processing-unit-gpu\",\"payouts\",\"recruiting-career-management\",\"hotels-accommodations\"],\"description\":\"**Job ID**\\n2026-19677\\n**Date posted**\\n04/12/2026\\n**Location**\\nCambridge, United Kingdom\\n**Category**\\nMachine Learning\\n  \\n  \\n**Job Description**\\nArm's Central Technology Machine Learning Group is looking for highly motivated and creative software engineers to join the ML compiler development team!\\n  \\n  \\nYou would join our diverse and dedicated team shaping the future of AI on Arm's platforms. We work on all aspects of ML graph compilation - model ingestion, low-level hardware programming, efficient memory allocation and performance optimisation.\\n  \\n  \\n**Responsibilities**\\nYou will contribute to the design and implementation of an AI/ML compiler and ensure that it integrates well with rest of our ML software stack.\\n  \\n  \\nWe are looking for an engineer who has a desire to build knowledge, learn new skills, can adapt to a constantly evolving environment and who enjoys complex problem solving. Given the impact and reach of this technology, you\u2019ll have an opportunity to collaborate with specialists across the company.\\n  \\n  \\n**Required Skills And Experience**\\n\\n- Experience with the whole software lifecycle -"
     }
   ]
 }
