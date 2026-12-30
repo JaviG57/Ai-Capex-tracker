@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T18:29:41.660891Z",
+  "generated_at": "2026-12-30T22:31:45.041838Z",
   "lookback_days": 365,
-  "states_ok": 35,
+  "states_ok": 34,
   "states_total": 44,
   "state_status": {
     "ak": "ok",
@@ -15,7 +15,7 @@
     "fl": "timeout",
     "ga": "ok",
     "hi": "ok",
-    "ia": "ok",
+    "ia": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
     "id": "ok",
     "il": "ok",
     "in": "ok",
@@ -41,7 +41,7 @@
     "ri": "ok",
     "sc": "ok",
     "sd": "ok",
-    "tn": "no output (exit 1): ectionError(err, request=request)\nrequests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))\n",
+    "tn": "no output (exit 1): che/Python/3.11.18/x64/lib/python3.11/site-packages/warn/utils.py\", line 356, in get_url\n    assert response.ok\n           ^^^^^^^^^^^\nAssertionError\n",
     "tx": "no output (exit 1): b/python3.11/site-packages/warn/scrapers/tx.py\", line 82, in scrape\n    raise Exception(\"Scraper isn't scraping.\")\nException: Scraper isn't scraping.\n",
     "ut": "ok",
     "va": "ok",
